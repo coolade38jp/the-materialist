@@ -103,6 +103,13 @@ a.top-btn{text-decoration:none}
 @media (max-width:560px){.figures-panel .fig-row .num{white-space:normal;text-align:right}}
 .watch-box{border:1px solid var(--rule);border-left:6px solid var(--red);background:var(--paper-dim);padding:13px 16px;margin:20px 0}
 .watch-box p{margin:0;font-size:15.5px;line-height:1.55;text-align:left}
+.watch-ed{font-family:var(--font-display);font-weight:900;font-size:clamp(22px,4.6vw,30px);line-height:1.15;margin:26px 0 4px;border-bottom:2px solid var(--rule);padding-bottom:10px}
+.watch-story{margin:22px 0 0}
+.watch-hed{display:flex;align-items:center;min-height:44px;padding:6px 0;background:none;border:none;font-family:var(--font-display);font-weight:800;font-size:19.5px;line-height:1.25;color:inherit;cursor:pointer;text-align:left}
+.watch-hed:hover,.watch-hed:focus-visible{color:var(--red-deep)}
+.watch-entry{border-bottom:1px solid var(--hair);padding:2px 0 14px}
+.watch-line{font-size:15.5px;line-height:1.6;margin:9px 0 0;max-width:820px}
+.watch-label{display:block;font-family:var(--font-ui);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:2px}
 .sig{font-family:var(--font-ui);font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;text-align:center;color:var(--ink-mute);margin-top:16px}
 .sources-list{list-style:none;margin:0;padding:0}
 .sources-list li{padding:10px 0 10px 20px;border-bottom:1px solid var(--hair);position:relative;font-size:15.5px;line-height:1.55}
@@ -591,7 +598,269 @@ a.top-btn{text-decoration:none}
 <button type="button" class="card" data-goto="art-editorial"><span class="thumb"><img src="assets/thumb-editorial.webp" alt="Editorial illustration of the Capitol dome behind a bound budget ledger and bundled documents" loading="lazy" /></span><span class="card-text"><span class="sec">Editorial &amp; Theory &middot; Commentary</span><span class="hed">The Budget Is a Distribution Fight With a Deadline Attached</span><span class="sum">Every December, Washington performs the same ceremony: a deadline, a stopgap, a threat, and a rescue at midnight. This year&rsquo;s open number is $1.5 trillion for defense, demanded in the same season that labour&rsquo;s share of national income fell below half for the first time since 1929.</span><span class="date">Tuesday, December 8, 2026</span><span class="read">Read the full editorial &rarr;</span></span></button>
 <button type="button" class="card" data-goto="art-theory"><span class="thumb"><img src="assets/thumb-theory.webp" alt="Editorial illustration of a public library reading room with open books" loading="lazy" /></span><span class="card-text"><span class="sec">Editorial &amp; Theory &middot; Theoretical Research</span><span class="hed">What a Public Budget Is</span><span class="sum">Marx&rsquo;s deductions from the social product in the Critique of the Gotha Programme, and the division of the working day in Capital, Chapter 17, read at national scale. Friday&rsquo;s deadline is simply the date by which one side&rsquo;s strength is measured against the other&rsquo;s.</span><span class="date">Tuesday, December 8, 2026</span><span class="read">Read the full piece &rarr;</span></span></button>
 <button type="button" class="card" data-goto="art-state"><span class="thumb"><img src="assets/thumb-theory.webp" alt="Editorial illustration of a public library reading room with open books" loading="lazy" /></span><span class="card-text"><span class="sec">Editorial &amp; Theory &middot; Theoretical Research</span><span class="hed">The State Is Not a Neutral Referee</span><span class="sum">When a strike is broken up or a picket line is policed, the official story is that the state is keeping order for everyone. The Manifesto and Lenin&rsquo;s The State and Revolution give a different answer: the state is a special coercive force that preserves the property relations it exists to guarantee, and any agency can be judged by three questions drawn from those texts.</span><span class="date">Tuesday, December 8, 2026</span><span class="read">Read the full piece &rarr;</span></span></button>
-</div><div class="end-nav"><button type="button" class="back-btn" data-goto="view-front">&larr; Back to front page</button></div></div>
+</div><button type="button" class="teaser" data-goto="view-watchlist"><span class="sec kicker" style="margin-bottom:4px">Standing Page</span><span class="hed">The Watch List</span><span class="sum">The dated commitments this edition made, story by story: what was said, when it falls due, and what happened. Settled only when the outcome is verified; everything else stands as still open.</span><span class="read">Open the Watch List &rarr;</span></button><div class="end-nav"><button type="button" class="back-btn" data-goto="view-front">&larr; Back to front page</button></div></div>
+<div class="view" id="view-watchlist"><div class="mini-mast"><img class="mini-mono" src="assets/branding/logos/monogram-square.svg" alt="" aria-hidden="true" /><button type="button" data-goto="view-front">THE MATERIALIST</button><span class="sub">A Materialist Analysis of Politics, Economics, and Society</span><span class="ed">Vol. I, No. 1 &middot; Tuesday, December 8, 2026</span></div><div class="sticky-bar"><button type="button" class="bar-name" data-bargoto="view-front">THE MATERIALIST</button><span class="bar-dept">Editorial &amp; Theory</span><span class="bar-links"><button type="button" class="top-btn" data-bargoto="view-sources">Sources</button><button type="button" class="top-btn" data-bargoto="view-research">Research <br>Desk</button><button type="button" class="top-btn" data-bargoto="view-archive">Edition <br>Archive</button><button type="button" class="top-btn" data-bargoto="view-search">Search</button></span></div><nav class="breadcrumb"><button type="button" data-goto="view-front">Front Page</button><span class="sep">/</span><button type="button" data-goto="view-sec-views">Editorial &amp; Theory</button><span class="sep">/</span>The Watch List</nav><div class="dept-open"><p class="kicker">Editorial &amp; Theory &middot; Standing Page</p><h2 class="headline" style="font-size:clamp(28px,5.4vw,40px)">The Watch List</h2><p class="sec-list-note">Every story in this newspaper says what to watch: the date on which its claims can be checked, and the evidence that would count against its analysis. This page keeps those commitments in one place, edition by edition, and reports what happened when each date arrives. A commitment is marked as settled here only when the outcome is verified. Until then it stands as still open.</p><p class="dept-count">Vol. I, No. 1 made 45 dated commitments across 37 stories.</p></div><h3 class="watch-ed">Vol. I, No. 1 &middot; Tuesday, December 8, 2026</h3><h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-lead">A Friday Deadline, a Stopgap, and a Demand for $1.5 Trillion in Military Spending &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>What this paper will watch is not the theatre but the two numbers that matter: the final military figure, and whether a single contested domestic claim, housing, health, or wages, advances by anything comparable.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Friday, December 11, 2026, the federal funding deadline</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-nvidia">Nvidia's Chief Acknowledges Smuggled Chips &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>A closed door hearing of the House intelligence committee, at which the smuggling acknowledgement would be tested, was scheduled for Thursday, December 10.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Thursday, December 10, 2026</p>
+<p class="watch-line"><span class="watch-label">Still open</span>The hearing sits behind closed doors today, and the committee plans no transcript and no public readout. No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-realestate">The House Votes to Write Real Estate Agents Out of the Labour Law &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Watch the Senate calendar: if S. 5646 moves, the sentence becomes the template, and the question for every other sales workforce in America becomes not whether the floor applies to them but how soon their association can afford the same lobby.</p>
+<p class="watch-line"><span class="watch-label">Due</span>No date set</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-permitting">Permitting Overhaul Signed Into Law &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>This paper will report the queue as it forms, project by project, and grade the act by its first year of decisions rather than by its title. The Nevada desk's watch on the state's lithium and copper projects is that test applied in this state.</p>
+<p class="watch-line"><span class="watch-label">Due</span>The act's first year of decisions, to December 2027</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-shenzhen">Three Presidents in Shenzhen, and the Allies Outside the Room &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The G20 meets in Miami on December 14 and 15, where the same three governments will again be in one room, and the tripolar claim made at Shenzhen can be tested against what the three do there.</p>
+<p class="watch-line"><span class="watch-label">Due</span>December 14 and 15, 2026</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-ukraine">Ukraine: Guarantees Discussed in Kyiv, Money Stalled in Brussels &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The European Council's summit of November 26 and 27 ended without agreement on the Union's budget or on a new 45 billion euro loan for Ukraine, and both decisions were postponed to the summit of December 17 and 18.</p>
+<p class="watch-line"><span class="watch-label">Due</span>December 17 and 18, 2026</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-iran">Washington Loosens One Sanctions List and Tightens Another Around Iran &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Treasury Secretary Bessent claimed that Iran will lose all of its oil income by the end of the month, for the first time in 47 years. Whether Iranian oil income in fact reaches zero is a measurable question, and this newspaper will return to it when December trade figures exist rather than repeat a projection as a result.</p>
+<p class="watch-line"><span class="watch-label">Due</span>The end of December 2026, checked against December trade figures</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-gaza">Gaza: A Stabilization Force Is Promised Within Sixty Days, and the Ceasefire's Dead Keep Count &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The stabilization force was promised within thirty to sixty days, a forecast by the official charged with producing it, not a verified arrival. This paper will judge the force, if it deploys, by the sequence it enforces, and will keep publishing the other timeline's count either way.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Within sixty days of the December 3 and 4 statements, by early February 2027</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No deployment has been reported. No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-mexico">Mexico Marches on Its Electoral Referee &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Whether the June 2027 midterms are run under the per party cap will be decided by the tribunal and the Congress in the coming months, and this paper will report the formula with the same attention it gives the vote.</p>
+<p class="watch-line"><span class="watch-label">Due</span>The coming months, before the June 2027 midterms</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-gambia">Barrow Wins a Third Term in The Gambia With 39.3 Percent &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Barrow's third term will be judged, in this paper's coverage, by the Sankara test rather than the constitutional one: what changes in the material life of the young people now taking the back way to Europe.</p>
+<p class="watch-line"><span class="watch-label">Due</span>No fixed date</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-portland">Portland City Workers Reach a Tentative Agreement &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>When the ratification vote is reported, we will report the terms against the original demands, wages, the cost of living adjustment, and layoff protections, and grade the settlement by that comparison rather than by the relief of its announcement.</p>
+<p class="watch-line"><span class="watch-label">Due</span>The members' vote on the December 1 tentative agreement</p>
+<p class="watch-line"><span class="watch-label">This happened</span>The members voted the agreement down on December 2: 83 percent no, on a turnout of 91 percent. The comparison this story promised is carried in this edition's second Portland story, and a second agreement followed; its count is the next entry on this page.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-portland2">Portland, the Second Act: The Members Vote No, a Second Union Walks Out, and a New Offer Lands &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>When the ballots close at 7 p.m. on Tuesday, this paper will report the count.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Tuesday, December 8, 2026, 7 p.m.</p>
+<p class="watch-line"><span class="watch-label">This happened</span>The members ratified the second agreement on December 8: more than 90 percent voted yes, on a turnout of 92 percent, and the strike, which began on November 9, ended. The workers returned on Wednesday, December 9. The agreement still goes to the City Council for its own ratification in the coming weeks.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-harvard">Harvard's Graduate Workers, Day 42 &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The mediation sessions of December 9, 11, and 17 will therefore be reported here with attention to a question the mediators will not ask: not only what Harvard settles for, but what every other administration watching learns that it can refuse.</p>
+<p class="watch-line"><span class="watch-label">Due</span>December 9, 11, and 17, 2026</p>
+<p class="watch-line"><span class="watch-label">Still open</span>The December 9 session has passed with no settlement reported, and the strike continues. The December 11 and 17 sessions are still to come. No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-output">Output Rises, Payrolls Shrink, and Labour's Share Falls Below Half &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>What to watch: Wednesday's decision and statement. A Reuters survey of 93 economists unanimously expected the Federal Reserve to raise its rate by a quarter point on Wednesday, December 9.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Wednesday, December 9, 2026</p>
+<p class="watch-line"><span class="watch-label">This happened</span>The Federal Reserve raised its target range by a quarter point, to 4.00 to 4.25 percent, on Wednesday, December 9, as the survey expectation said it would.</p>
+</div>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>What to watch: Thursday's November consumer price index, expected to show a monthly decline on energy with core inflation still firm.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Thursday, December 10, 2026</p>
+<p class="watch-line"><span class="watch-label">This happened</span>The Bureau of Labor Statistics reported on Thursday, December 10 that consumer prices fell 0.1 percent in November, and rose 3.7 percent over the year. Core prices rose 0.2 percent on the month and 2.9 percent over the year. The monthly decline came on energy, and the core stayed firm, as this story expected.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-prices">Prices Expected to Cool, Wages Already Have: The Week's Two Decisions &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>What to watch is double. On Wednesday, whether the Fed follows the unanimous survey expectation into a weakening labour market. On Thursday, whether the price print confirms the forecasters' calm.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Wednesday, December 9, and Thursday, December 10, 2026</p>
+<p class="watch-line"><span class="watch-label">This happened</span>Both halves landed as the forecasters had them: the Fed raised its rate by a quarter point on Wednesday, and Thursday's print showed prices down 0.1 percent on the month, with core prices up 0.2 percent.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-boulder">Boulder Highway Housing Hearing This Week, and What the Valley's Rents Say &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The Sunrise Manor Town Advisory Board was scheduled to hear Lennar's Lumora filing for a 165 lot subdivision on the Sam's Town RV park site. This paper will report the hearing's outcome and any testimony from the park's residents, because they are the only parties to this transaction who will not be quoted in the developer's filings.</p>
+<p class="watch-line"><span class="watch-label">Due</span>The week of December 8, 2026</p>
+<p class="watch-line"><span class="watch-label">Still open</span>The hearing was set for Thursday evening, December 10, after this page was prepared, and the county's Planning Commission is listed to take the filing next, on January 5, 2027. No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-schools">The School Board Votes 4 to 3 to Slow Down Its Own Closure Plan &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The district said it would start planning community meetings at once, and named January 6, 2027 as a possible date for another vote on the closure plan.</p>
+<p class="watch-line"><span class="watch-label">Due</span>January 6, 2027, a possible date named by the district</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-c1">Playtika Cuts One Worker in Seven, for the Second Time This Year &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The company's Form 8-K states a completion target of December 31, 2026 for the cuts.</p>
+<p class="watch-line"><span class="watch-label">Due</span>December 31, 2026</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The next quarterly filing, due in early 2027, is where the shape of the cut can be checked against the company's own numbers.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Early 2027</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Evidence that would count against this analysis: a filing or union report showing the cut fell mainly on vacant posts, or that displaced staff were moved into new roles at similar pay, would break the claim that the adjustment was routed through workers' livelihoods.</p>
+<p class="watch-line"><span class="watch-label">Due</span>No fixed date</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-c2">The Song Stayed the Same. The Music Money Halved. &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Under the court's October 9 scheduling order in the Mechanical Licensing Collective's case against Spotify, motion outlines are due on December 11, 2026, and responses on December 21, 2026.</p>
+<p class="watch-line"><span class="watch-label">Due</span>December 11 and December 21, 2026</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Evidence that would count against this analysis: a court ruling accepting Spotify's $9.99 valuation for royalty purposes, or a settlement that produces no adjustment to past Premium statements, would show that the change was lawful pricing rather than a transfer from songwriters. The Copyright Royalty Judges' rate proceeding for 2028 to 2032 carries no single date in the window.</p>
+<p class="watch-line"><span class="watch-label">Due</span>No fixed date</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-c3">Netflix Lost Warner Bros. It Hired the People Who Ran It. &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The dated test of the theatrical question is February 2027, when the label's first production, Narnia, runs in cinemas. Evidence that would count against this analysis: if the label's first slate is announced as streaming only, with no cinema release for any title, the claim that Netflix bought a theatrical capacity in executive form would fail.</p>
+<p class="watch-line"><span class="watch-label">Due</span>February 2027</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-c4">The Museum Kept the Mine Closed and Cut the Miners &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The museum's own figure puts the closure horizon at twelve to eighteen months, December 2027 to June 2028. The response of the Department for Culture, Media and Sport had no date published when this edition closed.</p>
+<p class="watch-line"><span class="watch-label">Due</span>December 2027 to June 2028</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Evidence that would count against this analysis: publication by the museum of a funded improvement plan with a reopening date and a staffing plan that recalls or replaces the guide posts at similar terms.</p>
+<p class="watch-line"><span class="watch-label">Due</span>No fixed date</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-c5">Eighteen Books Go on Trial in Denver &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The trial was set to close in mid December 2026, after eight trial days from December 7. Judge Sweeney's judgment had no date set when this edition closed.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Mid December 2026; the judgment's date not yet set</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-c6">Baseball Owners Lock the Doors to Force a Pay Ceiling &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Bargaining sessions were expected to resume in December 2026, with no date set. Spring training camps are scheduled to open on February 9, 2027, and Opening Day on March 24, 2027. Whether the players' refusal of a ceiling holds through a lost spring and a threatened season is the dispute's real stakes.</p>
+<p class="watch-line"><span class="watch-label">Due</span>December 2026; February 9, 2027; March 24, 2027</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-c7">The Fan Is Not the Customer, Says the Ticket Monopoly &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The summary judgment hearing before Judge Wu is set for March 4, 2027, and a trial in Los Angeles is scheduled for July 6, 2027 if the case survives.</p>
+<p class="watch-line"><span class="watch-label">Due</span>March 4, 2027; July 6, 2027</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-c8">Who Pays for the BBC When Nobody Watches Television &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The White Paper on BBC charter renewal was expected before Christmas 2026, with an announcement to Parliament promised by the Culture Secretary by December 31, 2026. The checkable claim in this analysis is that the government will choose breadth of base over the viewing link: a charge that reaches households whether or not they watch.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Before Christmas 2026; December 31, 2026</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-c9">Twelve Million Tracks, One Royalty Pool &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Universal's response in the royalty case is due on January 15, 2027, and DistroKid's reply on February 5, 2027. No hearing date had been set when this edition closed.</p>
+<p class="watch-line"><span class="watch-label">Due</span>January 15, 2027; February 5, 2027</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-c10">Preservation Is the Work the Market Will Not Pay For &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Three dated releases are on this brief's watch: the Robotech investigation on December 11, 2026, the Zimmerer collection release on December 17, 2026, and the design documents release on December 25, 2026.</p>
+<p class="watch-line"><span class="watch-label">Due</span>December 11, 17, and 25, 2026</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-t1">Meta Pays $331 Million More, and Louisiana Households Still Pay &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The Louisiana Public Service Commission meets in Shreveport on Wednesday, December 16, 2026, with the Cottonwood settlement vote on its agenda. The Baton Rouge lawsuit on the fast track amendment had no hearing date published when this edition closed.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Wednesday, December 16, 2026</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>This story's reading would count against itself if the commission's final order shows home bills falling, rather than rising by a smaller amount, as a result of the Cottonwood purchase.</p>
+<p class="watch-line"><span class="watch-label">Due</span>The commission's final order, no date set</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-t2">Congress Writes the Chip Ban Into the Defence Bill &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The House Rules Committee was to meet on the defence bill compromise on Wednesday, December 9, 2026, at noon Eastern time.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Wednesday, December 9, 2026</p>
+<p class="watch-line"><span class="watch-label">This happened</span>The committee reported the rule for the compromise bill on December 9, by a vote of 7 to 5, sending the bill to the floor. The floor votes had not been held when this page was prepared.</p>
+</div>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>A joint explanatory statement was expected around Friday, December 11, 2026, and the floor votes in the House and Senate had no dates set. The statutory deadline is the end of the 119th Congress, January 3, 2027. This story's analysis would count against itself if the enacted text drops the licence requirement and the notice clause for Congress, leaving the controls where they were, in executive rules.</p>
+<p class="watch-line"><span class="watch-label">Due</span>December 11, 2026; January 3, 2027</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-t3">Two Counts of AI and Jobs, and They Do Not Agree &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Challenger, Gray &amp; Christmas's December 2026 report is scheduled for Thursday, January 7, 2027. This story's analysis would count against itself if future OECD or payroll data show hiring of staff at the start of their careers recovering at employers using AI while AI blamed announcements keep rising.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Thursday, January 7, 2027</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-t4">The Toll Booth Stays Open: Apple's Wallet Fees Survive Another Court &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Scheduling orders in the wallet fees case are expected during 2027, with a trial proposed for December 2027. This story's analysis would count against itself if the case ends with the channel opened to rival wallets while the issuer fee survives intact by agreement.</p>
+<p class="watch-line"><span class="watch-label">Due</span>During 2027; December 2027, proposed</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-t5">The Hands Inside the Machine Organise Across Borders &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>Data Workers United's international gathering is announced for autumn 2027, with no exact date published. The brief's test is whether the network becomes an organisation, and its measure is the network's first publicly supported labour dispute, whose date is unknown.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Autumn 2027, no exact date published</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-t6">One Year of Australia's Teen Ban: The Platforms Count the Accounts, the Teenagers Stay &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The paper is watching Thursday, December 10, 2026, the ban's first anniversary, for the government's formal response to the one-year facts.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Thursday, December 10, 2026</p>
+<p class="watch-line"><span class="watch-label">This happened</span>The response came on the anniversary. The Prime Minister said the plan to get under-16s off social media is working, pointing to fewer reports of online harm. The regulator's own figures, released the same week, showed the share of under-16s using social media with an account down from 49 percent to 42 percent in the first six months, and unchanged since the first three months. The first penalty under the law landed this week: TikTok was fined for failing to hand over compliance documents.</p>
+</div>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The High Court decision in Reddit's challenge, heard in early November 2026, has no decision date set.</p>
+<p class="watch-line"><span class="watch-label">Due</span>No date set</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-t7">Less Than a Tonne of Gallium: China Opens the Tap a Crack, and the Price of the Opening Is the Point &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The paper is watching Wednesday, January 27, 2027, when the suspension under Announcement No. 59 expires, and any ministry licensing notice naming the December 8 buyer and its volume.</p>
+<p class="watch-line"><span class="watch-label">Due</span>Wednesday, January 27, 2027</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-t8">Six Extra Weeks: What the Reuters Contract Says About AI, in the Union's Own Summary &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The paper is watching for the Reuters Guild ratification result from the vote held Tuesday, December 8, 2026, and for the full contract text when members or the company release it, against which the summary this story stands on can be checked line by line.</p>
+<p class="watch-line"><span class="watch-label">Due</span>The vote of December 8, 2026; the result unpublished when this edition closed</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet. The result was unpublished when this edition closed, and no announcement has been verified since.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-t9">29.4 Billion Dollars: The Auction Ledger Behind the New Law on Data Centre Power &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The paper is watching the PJM capacity auction for the 2029/30 delivery year, running December 9 to 15, 2026; the consumer advocate complaint seeking a delay to that auction, at FERC in docket EL27-21, with responses due December 17, 2026; and Wednesday, March 3, 2027, the deadline for FERC to propose its transmission pricing rule.</p>
+<p class="watch-line"><span class="watch-label">Due</span>December 9 to 15, 2026; December 17, 2026; March 3, 2027</p>
+<p class="watch-line"><span class="watch-label">Still open</span>The auction is running now, December 9 to 15. No verified result yet.</p>
+</div>
+<h4 class="watch-story"><button type="button" class="watch-hed" data-goto="art-t10">Texas Stops Taxing the Toll: Platform Fees Leave the Sales Tax Base &rarr;</button></h4>
+<div class="watch-entry">
+<p class="watch-line"><span class="watch-label">This was said</span>The paper is watching the first monthly marketplace statements covering sales after December 7, 2026, received in January 2027, to confirm the tax line has vanished, and any Comptroller figure for the revenue given up. January statements still charging the tax would show the published rule is not the applied rule.</p>
+<p class="watch-line"><span class="watch-label">Due</span>January 2027</p>
+<p class="watch-line"><span class="watch-label">Still open</span>No verified result yet.</p>
+</div><div class="end-nav"><button type="button" class="back-btn" data-goto="view-sec-views">&larr; Return to Editorial &amp; Theory</button><button type="button" class="back-btn" data-goto="view-front">Back to front page</button></div></div>
 
 <!-- ============ EDITION 1.0 FULL ARTICLES ============ -->
 <div class="view" id="art-lead"><div class="mini-mast"><img class="mini-mono" src="assets/branding/logos/monogram-square.svg" alt="" aria-hidden="true" /><button type="button" data-goto="view-front">THE MATERIALIST</button><span class="sub">A Materialist Analysis of Politics, Economics, and Society</span><span class="ed">Vol. I, No. 1 &middot; Tuesday, December 8, 2026</span></div><div class="sticky-bar"><button type="button" class="bar-name" data-bargoto="view-front">THE MATERIALIST</button><span class="bar-dept">United States</span><span class="bar-links"><button type="button" class="top-btn" data-bargoto="view-sources">Sources</button><button type="button" class="top-btn" data-bargoto="view-research">Research <br>Desk</button><button type="button" class="top-btn" data-bargoto="view-archive">Edition <br>Archive</button><button type="button" class="top-btn" data-bargoto="view-search">Search</button></span></div><div class="end-nav top-nav"><button type="button" class="back-btn" data-goto="view-sec-us">&larr; Return to United States</button><button type="button" class="back-btn" data-goto="view-front">Back to front page</button></div><div class="article-wrap lead-article"><nav class="breadcrumb"><button type="button" data-goto="view-front">Front Page</button><span class="sep">/</span><button type="button" data-goto="view-sec-us">United States</button></nav><div class="bigcard"><span class="bigcard-media"><span class="bigcard-img"><img src="assets/lead-wide.webp" alt="Editorial illustration of the United States Capitol building" /></span><span class="bigcard-cap">Editorial illustration: the Capitol, where the funding deadline and the defense demand meet.</span></span><span class="bigcard-text"><span class="sec">Lead Story &middot; United States &middot; Reporting and Analysis</span><span class="bigcard-hed">A Friday Deadline, a Stopgap, and a Demand for $1.5 Trillion in Military Spending</span><span class="sum">Federal funding expires Friday, December 11, none of the fiscal year&rsquo;s appropriations bills has been enacted, and the only open number in the negotiation is the military&rsquo;s share, demanded at $1.5 trillion, with Ukraine&rsquo;s aid held as the threat. The stopgap, this paper argues, is not a failure of the budget process but its real content: the existing distribution, frozen, with one claim allowed to grow.</span><span class="bigcard-meta">The Materialist &middot; United States Desk &middot; Tuesday, December 8, 2026 &middot; 11 min read</span></span></div><div class="lang-bar"><div class="lang-toggle" role="group" aria-label="Text version"><button type="button" class="lang-opt" data-lang="original" aria-pressed="false">Original</button><button type="button" class="lang-opt is-active" data-lang="plain" aria-pressed="true">Plain Language</button></div><p class="lang-note">Plain Language is a reading aid. The Original text is the canonical version.</p></div><p class="deck" data-stand-lang="plain">Federal funding expires Friday, December 11, none of the fiscal year's appropriations bills has been enacted, and the only open number in the negotiation is the military's share, demanded at $1.5 trillion, with Ukraine's aid held as the threat. The stopgap, this paper argues, is not a failure of the budget process but its real content: the existing distribution, frozen, with one claim allowed to grow.</p><div class="article-body" data-body-lang="original" hidden>
