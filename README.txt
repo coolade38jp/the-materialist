@@ -1,0 +1,47 @@
+THE MATERIALIST - Edition 1.0
+Standalone website folder
+==========================
+
+WHAT THIS IS
+This folder is THE MATERIALIST (Edition 1.0) as a complete, self contained
+static website: the same page that runs in the Muse Space, extracted exactly
+as built. It contains the front page, all 50 articles with the Original /
+Plain Language toggle on each one, the Sources view, the Research Desk, and
+the Edition Archive (added 2026-12-09, seeded with Edition 1.0). Sources and
+Research Desk are also permanent buttons at the top of every view. It also
+contains the Protocol 2.0 Test Supplement (added 2026-12-09): 20 further
+stories in two new sections, Culture and Technology & AI, 10 in each, each
+with the same Original / Plain Language toggle.
+
+STRUCTURE
+  index.html    The entire site in one page (all views are inside it).
+  assets/       Every image the page uses (75 files). The page already
+                references them with relative paths (assets/...), so the
+                folder works unchanged wherever it is put.
+  README.txt    This file.
+
+HOW TO VIEW IT
+Open index.html in any web browser. No server, no build step, no install.
+It works from a local disk, a USB stick, or any file share. One note: the
+headline and body fonts (Playfair Display, Newsreader, Libre Franklin) load
+from Google Fonts when the computer is online; offline, the page falls back
+to the browser's serif and sans fonts and everything still reads and works.
+
+HOW TO HOST IT
+Upload the CONTENTS of this folder (index.html, assets/, README.txt),
+keeping the same structure, to any static web host: Netlify Drop, Cloudflare
+Pages, GitHub Pages, Vercel, an S3 bucket, or a plain web server directory.
+index.html must sit at the site root with the assets folder beside it.
+No database, no server side code, nothing to configure.
+
+Extracted 2026-12-08 from the THE MATERIALIST Muse Space (slug:
+the-materialist), current build, unmodified. Refreshed 2026-12-09 from the
+updated Space build (Research Desk figures from the works dataset and the
+Previous Editions archive), same method.
+Refreshed again 2026-12-09 from the Space build carrying the Protocol 2.0
+Test Supplement (two new sections, Culture and Technology & AI, 20 stories
+with 20 new thumbnails, and the permanent Sources and Research Desk top
+buttons), same method.
+Refreshed again 2026-12-09 from the current Space build, same method.
+Refreshed again 2026-12-09 from the current Space build, same method.
+Refreshed again 2026-12-09 from the current Space build, same method.
