@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img">
+<title>THE MATERIALIST</title>
+<desc>Editorial identity for THE MATERIALIST newspaper and political-economic journal.</desc>
+
+
+<rect width="1200" height="360" fill="#211C19"/>
+<text x="600" y="108" text-anchor="middle" fill="#F2EBDD" font-family="Georgia, 'Times New Roman', serif" font-size="54" letter-spacing="8">THE</text>
+<text x="600" y="238" text-anchor="middle" fill="#F2EBDD" font-family="Georgia, 'Times New Roman', serif" font-size="142" font-weight="700" letter-spacing="-5">MATERIALIST</text>
+<path d="M105 266 H1095" stroke="#B18A56" stroke-width="5"/>
+<path d="M105 277 H1095" stroke="#B18A56" stroke-width="1.5"/>
+<text x="600" y="322" text-anchor="middle" fill="#F2EBDD" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-style="italic">A Materialist Analysis of Politics, Economics, and Society</text>
+
+</svg>
