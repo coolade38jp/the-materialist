@@ -8,7 +8,8 @@ static website, generated from the same build that runs in the Muse Space.
 Since the multi-page restructure recorded in the last refresh line at the
 foot of this file, the site has a real address for every page: a front page
 at the root, one page for each of the eight departments, one page for each
-of the 71 articles under its department, and standing pages for Sources,
+of the 71 articles under its department and edition
+(/{department}/vol-1-no-1/{article-slug}/), and standing pages for Sources,
 the Research Desk, the Edition Archive, the Watch List, and Search. Every
 article carries the Original / Plain Language toggle, and the reader's
 choice now persists from page to page. The magazine edition is in
@@ -21,11 +22,18 @@ STRUCTURE
                       restructure) is sent on to that page's new address
                       before anything renders, so links shared earlier keep
                       working.
+  404.html            The page GitHub Pages serves for an address with no
+                      file of its own. It carries the redirect map for the
+                      article addresses used before the edition segment
+                      was added, sending those visitors on to the current
+                      addresses.
   united-states/, international/, labor/, political-economy/,
   technology-ai/, nevada/, culture/, editorial-theory/
                       One folder per department, holding the department
-                      page (index.html) and one folder per article, each
-                      with its own index.html.
+                      page (index.html) and a vol-1-no-1 folder (the
+                      edition segment, derived from the edition name)
+                      holding one folder per article, each with its own
+                      index.html.
   sources/, research-desk/, edition-archive/, watch-list/, search/
                       The standing pages, each an index.html in its folder.
   search-index.json   The generated index the Search page loads.
@@ -94,3 +102,4 @@ Refresh, December 10, 2026: the Watch List, a new standing page in Editorial & T
 Refresh, December 10, 2026: the house style sweep, at the owner's direction. The paper adopted a one page House Style Sheet (US spelling and number forms) and Vol. I, No. 1 was swept to match it on every surface: labor, center, defense, and program forms throughout both text versions of all 71 stories, the cards, the listings, and the Watch List page; spelled-out amounts in the gallium, Reuters, and auction stories now take the dollar form ("$31.50 a pound", "$5,150", "$29.4 billion"); "eight per cent" is now "eight percent"; and the gallium story's headline is now "Less Than a Metric Ton of Gallium". Protected forms stand unchanged: the book titles Wage Labour and Capital and Critique of the Gotha Programme, the UK television licence and licence fee in the BBC story, and Storey County. No facts, figures, or arguments changed. Index rebuilt from the current Space build; assets unchanged.
 Refresh, December 10, 2026: "How we counted" methods blocks, at the owner's direction, under Story Protocol 2.0, Section 4A. The edition's twelve data stories now close their figures panels with a short "How we counted" block: where the story's headline figures came from, what they do and do not include, and what would change them. The twelve are the Output story, Prices, the deficit story, the debt story, Construction, the ISM survey story, the Forecast story, the Boulder story, and the supplement's music money (C2), streaming royalties (C9), AI and jobs (T3), and data center auction (T9) stories. Each block sits outside the text versions, so it reads identically under the Original and Plain Language toggle. No article text, figure, or navigation changed. Index rebuilt from the current Space build; assets unchanged.
 Refresh, December 10, 2026: the multi-page restructure, at the owner's direction. The site is no longer a single page with fragment addresses. A generator kept in the project records, with the full address map, emits a front page at the root, a page for each of the eight departments, a page for each of the 71 articles at /{department}/{article-slug}/, standing pages for Sources, the Research Desk, the Edition Archive, the Watch List, and Search, and the generated search-index.json; this folder now carries that tree in place of the single index.html. Each article page carries its own title, canonical address, and share preview (its headline, its summary, and its own illustration). The Original / Plain Language toggle persists from page to page; search keeps its ranking, softened matching, department and type chips, and edition dropdown, with result rows as real links. The figures panels stand on the same 41 stories and the "How we counted" blocks on the same 12, and no article text changed. Old fragment addresses keep working through the redirect shim in the root page. Assets are unchanged, and the six former briefs' header originals (thumb-briefs, thumb-c5, thumb-c10, thumb-india, thumb-t5, thumb-t10) that the old folder lacked are included, so every referenced file is present.
+Refresh, December 10, 2026: article addresses gain an edition segment, at the owner's direction. Every article now sits at /{department}/vol-1-no-1/{article-slug}/; the segment is derived from the edition name by the generator, so a future edition mints its own from its own name. Department and standing page addresses are unchanged, and no article text changed. Both older address forms keep working: the fragment shim in the root page covers the pre-restructure fragment addresses, and a new root 404.html carries the redirect map for the category/story addresses published earlier the same day; GitHub Pages serves that page only for addresses with no file of their own, and the old article files remain in the repository, as the snapshot route does not delete. The search index carries the new addresses, and result links point to them. Index rebuilt from the current Space build; assets unchanged.
