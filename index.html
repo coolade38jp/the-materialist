@@ -321,6 +321,8 @@ a.top-btn{text-decoration:none}
 .filter-chip{min-height:44px;padding:10px 14px;border:2px solid var(--rule);background:var(--paper-hi);color:var(--ink-soft);font-family:var(--font-ui);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
 .filter-chip[aria-pressed="true"]{background:var(--ink);color:var(--paper-hi);border-color:var(--ink)}
 .filter-chip:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+.filter-select{display:block;width:100%;max-width:420px;box-sizing:border-box;min-height:48px;padding:10px 12px;border:2px solid var(--rule);background:var(--paper-hi);color:var(--ink);font-family:var(--font-ui);font-size:13px;font-weight:700;letter-spacing:.06em;cursor:pointer}
+.filter-select:focus-visible{outline:3px solid var(--red);outline-offset:1px}
 .search-count{font-family:var(--font-ui);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:22px 0 0}
 .search-state{font-size:16px;font-style:italic;color:var(--ink-soft);line-height:1.6;max-width:760px;margin:18px 0 0}
 .search-subhead{font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:26px 0 0}
@@ -1554,11 +1556,11 @@ a.top-btn{text-decoration:none}
 </div>
 </div>
 <div class="filter-group">
-<p class="filter-label" id="editionFilterLabel">Edition</p>
-<div class="chip-row" role="group" aria-labelledby="editionFilterLabel">
-<button type="button" class="filter-chip" data-chip-group="edition" data-chip-value="" aria-pressed="true">All Editions</button>
-<button type="button" class="filter-chip" data-chip-group="edition" data-chip-value="Vol. I, No. 1" aria-pressed="false">Vol. I, No. 1</button>
-</div>
+<label class="filter-label" for="editionFilter">Edition</label>
+<select class="filter-select" id="editionFilter" name="edition" aria-label="Filter by edition">
+<option value="" selected>All Editions</option>
+<option value="Vol. I, No. 1">Vol. I, No. 1</option>
+</select>
 </div>
 <p class="search-count" id="searchCount" aria-live="polite"></p>
 <div id="searchResults"></div>
@@ -1910,6 +1912,28 @@ document.addEventListener('click',function(e){
     }
     window.tmSearch.articles=articles.length;
     window.tmSearch.extras=extras.length;
+    fillEditionOptions();
+  }
+  function fillEditionOptions(){
+    var sel=document.getElementById('editionFilter');
+    if(!sel){return;}
+    var seen=[];
+    var i;
+    for(i=0;i<articles.length;i++){if(articles[i].edition&&seen.indexOf(articles[i].edition)<0){seen.push(articles[i].edition);}}
+    for(i=0;i<extras.length;i++){if(extras[i].edition&&seen.indexOf(extras[i].edition)<0){seen.push(extras[i].edition);}}
+    while(sel.firstChild){sel.removeChild(sel.firstChild);}
+    var all=document.createElement('option');
+    all.value='';
+    all.textContent='All Editions';
+    sel.appendChild(all);
+    for(i=0;i<seen.length;i++){
+      var op=document.createElement('option');
+      op.value=seen[i];
+      op.textContent=seen[i];
+      sel.appendChild(op);
+    }
+    if(state.edition&&seen.indexOf(state.edition)<0){state.edition='';}
+    sel.value=state.edition;
   }
   function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
   function markSnippet(container,snippetText,words){
@@ -2118,10 +2142,13 @@ document.addEventListener('click',function(e){
         }
         if(group==='dept'){state.dept=val;}
         if(group==='type'){state.type=val;}
-        if(group==='edition'){state.edition=val;}
         buildIndex();
         runSearch();
       });
+    }
+    var edSel=document.getElementById('editionFilter');
+    if(edSel){
+      edSel.addEventListener('change',function(){state.edition=edSel.value;buildIndex();runSearch();});
     }
     document.addEventListener('click',function(e){
       if(e.target&&e.target.closest&&e.target.closest('.lang-opt')&&built){runSearch();}
