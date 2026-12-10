@@ -77,6 +77,11 @@ figure{margin:0}figcaption{font-size:13px;font-style:italic;color:var(--ink-mute
 .teaser .hed{font-family:var(--font-display);font-weight:800;font-size:clamp(21px,4.4vw,28px);line-height:1.2;display:block}
 .teaser .sum{font-size:15px;color:var(--ink-soft);line-height:1.6;display:block;margin-top:6px}
 .teaser .read{display:inline-flex;align-items:center;min-height:44px;font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red-deep)}
+/* --- Magazine download offer --- */
+.mag-block{cursor:default}
+.mag-block:hover{outline:none}
+a.top-btn{text-decoration:none}
+.mag-block .top-btn{margin-top:14px}
 /* Article view */
 .back-btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 18px;border:2px solid var(--rule);background:var(--ink);color:var(--paper-hi);font-family:var(--font-ui);font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;text-decoration:none;margin:18px 0}
 .back-btn:hover,.back-btn:focus-visible{background:var(--red-deep);border-color:var(--red-deep)}
@@ -490,6 +495,7 @@ figure{margin:0}figcaption{font-size:13px;font-style:italic;color:var(--ink-mute
   <button type="button" class="teaser" data-goto="view-sources"><span class="sec kicker" style="margin-bottom:4px">Verification</span><span class="hed">Sources and Further Reading</span><span class="sum">The full source log for the Vol. I, No. 1: the Bureau of Labor Statistics and Bureau of Economic Analysis releases, the Federal Reserve Bank of New York survey, OFAC notices, the Teamsters statement, and the library works cited story by story, plus the note on this edition's sourcing at the foot of this page.</span><span class="read">View sources &rarr;</span></button>
   <button type="button" class="teaser has-thumb" data-goto="view-research"><span class="thumb"><img src="assets/thumb-research.webp" alt="Editorial illustration of a research archive desk stacked with books and papers" loading="lazy" /></span><span class="card-text"><span class="sec kicker" style="margin-bottom:4px">The Research Desk</span><span class="hed">The Research Desk: The Library Behind This Edition</span><span class="sum">160 works in the library catalogue, 127 of them held in full text; 146 stored text files totalling 6,183,108 words; and a searchable index of 458 documents. The Vol. I, No. 1 launched December 8, 2026, and every story's analysis is drawn from the library catalogued at the Research Desk, whose figures come from the verified catalogue of holdings.</span><span class="read">Visit the Research Desk &rarr;</span></span></button>
   <button type="button" class="teaser" data-goto="view-archive"><span class="sec kicker" style="margin-bottom:4px">The Archive</span><span class="hed">Edition Archive</span><span class="sum">The Vol. I, No. 1 is the founding edition of THE MATERIALIST. Every edition since is kept here, whole, as it was published.</span><span class="read">Browse the archive &rarr;</span></button>   <button type="button" class="teaser" data-goto="view-search"><span class="sec kicker" style="margin-bottom:4px">The Edition</span><span class="hed">Search the Edition</span><span class="sum">Search every story in this edition, the Sources directory, and the Research Desk, by word or phrase, and narrow the results by department, type, and date.</span><span class="read">Search the edition &rarr;</span></button>
+  <div class="teaser mag-block"><span class="sec kicker" style="margin-bottom:4px">The Magazine</span><span class="hed">The Magazine Edition</span><span class="sum">Vol. I, No. 1 as a complete magazine: 210 pages, free to download.</span><a class="top-btn" href="downloads/THE_MATERIALIST_Volume_I_No_1_Digital.pdf">Download the Magazine (PDF)</a></div>
   <footer class="colophon"><p class="end-mark">End of the Vol. I, No. 1: Front Page</p><p>THE MATERIALIST &middot; Vol. I, No. 1 &middot; Tuesday, December 8, 2026 &middot; Covering December 1 to 9, 2026 &middot; Las Vegas, Nevada</p></footer>
 
 </div>
@@ -1585,6 +1591,7 @@ figure{margin:0}figcaption{font-size:13px;font-style:italic;color:var(--ink-mute
 <ul class="edition-list">
 <li><button type="button" class="edition-entry" data-goto="view-front"><span class="ed-name">Vol. I, No. 1, Tuesday, December 8, 2026</span><span class="ed-go">Read the edition &rarr;</span></button></li>
 </ul>
+<div class="mag-offer"><p class="sec-list-note">Vol. I, No. 1 as a complete magazine: 210 pages, free to download.</p><a class="top-btn" href="downloads/THE_MATERIALIST_Volume_I_No_1_Digital.pdf">Download the Magazine (PDF)</a></div>
 
 </div>
 <button type="button" class="back-btn" data-goto="view-front">&larr; Back to front page</button></div>
