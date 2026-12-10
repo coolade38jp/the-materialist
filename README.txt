@@ -1,38 +1,55 @@
-THE MATERIALIST - Edition 1.0
+THE MATERIALIST - Vol. I, No. 1
 Standalone website folder
 ==========================
 
 WHAT THIS IS
-This folder is THE MATERIALIST (Edition 1.0) as a complete, self contained
-static website: the same page that runs in the Muse Space, extracted exactly
-as built. It contains the front page, all 50 articles with the Original /
-Plain Language toggle on each one, the Sources view, the Research Desk, and
-the Edition Archive (added 2026-12-09, seeded with Edition 1.0). Sources and
-Research Desk are also permanent buttons at the top of every view. It also
-contains the Protocol 2.0 Test Supplement (added 2026-12-09): 20 further
-stories in two new sections, Culture and Technology & AI, 10 in each, each
-with the same Original / Plain Language toggle.
+This folder is THE MATERIALIST (Vol. I, No. 1) as a complete, self contained
+static website, generated from the same build that runs in the Muse Space.
+Since the multi-page restructure recorded in the last refresh line at the
+foot of this file, the site has a real address for every page: a front page
+at the root, one page for each of the eight departments, one page for each
+of the 71 articles under its department, and standing pages for Sources,
+the Research Desk, the Edition Archive, the Watch List, and Search. Every
+article carries the Original / Plain Language toggle, and the reader's
+choice now persists from page to page. The magazine edition is in
+downloads/ as a free PDF download.
 
 STRUCTURE
-  index.html    The entire site in one page (all views are inside it).
-  assets/       Every image the page uses (75 files). The page already
-                references them with relative paths (assets/...), so the
-                folder works unchanged wherever it is put.
-  README.txt    This file.
+  index.html          The front page. It also carries a small redirect shim:
+                      an old fragment address (the site root followed by a
+                      view name, the form every address took before the
+                      restructure) is sent on to that page's new address
+                      before anything renders, so links shared earlier keep
+                      working.
+  united-states/, international/, labor/, political-economy/,
+  technology-ai/, nevada/, culture/, editorial-theory/
+                      One folder per department, holding the department
+                      page (index.html) and one folder per article, each
+                      with its own index.html.
+  sources/, research-desk/, edition-archive/, watch-list/, search/
+                      The standing pages, each an index.html in its folder.
+  search-index.json   The generated index the Search page loads.
+  assets/             Every image and font the site uses. Pages reference
+                      them with relative paths, so the folder works
+                      unchanged wherever it is put.
+  downloads/          The magazine edition PDF.
+  README.txt          This file.
 
 HOW TO VIEW IT
-Open index.html in any web browser. No server, no build step, no install.
-It works from a local disk, a USB stick, or any file share. One note: the
-headline and body fonts (Playfair Display, Newsreader, Libre Franklin) load
-from Google Fonts when the computer is online; offline, the page falls back
-to the browser's serif and sans fonts and everything still reads and works.
+Serve the folder with any static file server, or use the hosted copy, for
+the full site. Every page and link also works from a local disk, with one
+exception: the Search page loads search-index.json as a separate file, and
+browsers will not fetch it from a local file address, so search needs the
+folder served over HTTP. No build step, no install, no database. The fonts
+(Newsreader and Inter) are self hosted in assets/, so the site makes no
+external font requests and reads the same offline.
 
 HOW TO HOST IT
-Upload the CONTENTS of this folder (index.html, assets/, README.txt),
-keeping the same structure, to any static web host: Netlify Drop, Cloudflare
-Pages, GitHub Pages, Vercel, an S3 bucket, or a plain web server directory.
-index.html must sit at the site root with the assets folder beside it.
-No database, no server side code, nothing to configure.
+Upload the CONTENTS of this folder, keeping the same structure, to any
+static web host: Netlify Drop, Cloudflare Pages, GitHub Pages, Vercel, an
+S3 bucket, or a plain web server directory. index.html must sit at the site
+root with the department, standing page, assets, and downloads folders
+beside it. No server side code, nothing to configure.
 
 Extracted 2026-12-08 from the THE MATERIALIST Muse Space (slug:
 the-materialist), current build, unmodified. Refreshed 2026-12-09 from the
@@ -76,3 +93,4 @@ Refresh, December 10, 2026: softer search matching, at the owner's direction. Th
 Refresh, December 10, 2026: the Watch List, a new standing page in Editorial & Theory, at the owner's direction. The page keeps this edition's dated commitments in one place: 45 commitments across 37 stories, each with what the story said, the date it falls due, and what happened, marked as settled only where the outcome is verified and otherwise standing as still open. Five outcomes are recorded as settled at this refresh: the Federal Reserve's December 9 decision, the November consumer price index of December 10, Portland's ratification of December 8, the House Rules Committee's December 9 vote on the defence bill, and the Australian government's response at the teen ban's first anniversary on December 10. The page is reachable from a link block in the Editorial & Theory listing; the listing's story count is unchanged, because the page is not a story. No article text changed. Index rebuilt from the current Space build; assets unchanged.
 Refresh, December 10, 2026: the house style sweep, at the owner's direction. The paper adopted a one page House Style Sheet (US spelling and number forms) and Vol. I, No. 1 was swept to match it on every surface: labor, center, defense, and program forms throughout both text versions of all 71 stories, the cards, the listings, and the Watch List page; spelled-out amounts in the gallium, Reuters, and auction stories now take the dollar form ("$31.50 a pound", "$5,150", "$29.4 billion"); "eight per cent" is now "eight percent"; and the gallium story's headline is now "Less Than a Metric Ton of Gallium". Protected forms stand unchanged: the book titles Wage Labour and Capital and Critique of the Gotha Programme, the UK television licence and licence fee in the BBC story, and Storey County. No facts, figures, or arguments changed. Index rebuilt from the current Space build; assets unchanged.
 Refresh, December 10, 2026: "How we counted" methods blocks, at the owner's direction, under Story Protocol 2.0, Section 4A. The edition's twelve data stories now close their figures panels with a short "How we counted" block: where the story's headline figures came from, what they do and do not include, and what would change them. The twelve are the Output story, Prices, the deficit story, the debt story, Construction, the ISM survey story, the Forecast story, the Boulder story, and the supplement's music money (C2), streaming royalties (C9), AI and jobs (T3), and data center auction (T9) stories. Each block sits outside the text versions, so it reads identically under the Original and Plain Language toggle. No article text, figure, or navigation changed. Index rebuilt from the current Space build; assets unchanged.
+Refresh, December 10, 2026: the multi-page restructure, at the owner's direction. The site is no longer a single page with fragment addresses. A generator kept in the project records, with the full address map, emits a front page at the root, a page for each of the eight departments, a page for each of the 71 articles at /{department}/{article-slug}/, standing pages for Sources, the Research Desk, the Edition Archive, the Watch List, and Search, and the generated search-index.json; this folder now carries that tree in place of the single index.html. Each article page carries its own title, canonical address, and share preview (its headline, its summary, and its own illustration). The Original / Plain Language toggle persists from page to page; search keeps its ranking, softened matching, department and type chips, and edition dropdown, with result rows as real links. The figures panels stand on the same 41 stories and the "How we counted" blocks on the same 12, and no article text changed. Old fragment addresses keep working through the redirect shim in the root page. Assets are unchanged, and the six former briefs' header originals (thumb-briefs, thumb-c5, thumb-c10, thumb-india, thumb-t5, thumb-t10) that the old folder lacked are included, so every referenced file is present.

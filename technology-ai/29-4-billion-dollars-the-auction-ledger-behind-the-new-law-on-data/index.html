@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" type="image/svg+xml" href="../../assets/branding/icons/favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/branding/icons/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/branding/icons/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="../../assets/branding/icons/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/branding/icons/favicon-180.png" />
+<meta name="description" content="A federal law signed December 3 says new data centers must pay their own power costs; the PJM market monitor's figures show what households have been paying until now." />
+<meta property="og:title" content="29.4 Billion Dollars: The Auction Ledger Behind the New Law on Data Center Power · THE MATERIALIST" />
+<meta property="og:description" content="A federal law signed December 3 says new data centers must pay their own power costs; the PJM market monitor's figures show what households have been paying until now." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://coolade38jp.github.io/the-materialist/technology-ai/29-4-billion-dollars-the-auction-ledger-behind-the-new-law-on-data/" />
+<meta property="og:image" content="https://coolade38jp.github.io/the-materialist/assets/thumb-t9.webp" />
+<link rel="canonical" href="https://coolade38jp.github.io/the-materialist/technology-ai/29-4-billion-dollars-the-auction-ledger-behind-the-new-law-on-data/" />
+<title>29.4 Billion Dollars: The Auction Ledger Behind the New Law on Data Center Power · THE MATERIALIST</title>
+<style>
+
+/* Self-hosted brand fonts (Newsreader + Inter, SIL OFL). No external font requests. */
+
+
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url("../../assets/branding/fonts/inter-normal-latin.woff2") format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
+
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:200 800;font-display:swap;src:url("../../assets/branding/fonts/newsreader-italic-latin.woff2") format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
+
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:200 800;font-display:swap;src:url("../../assets/branding/fonts/newsreader-normal-latin.woff2") format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+:root{--paper:#F2EBDD;--paper-hi:#FFFDF8;--paper-dim:#EFE7D2;--ink:#211C19;--ink-soft:#3D362C;--ink-mute:#655D51;--red:#772B27;--red-deep:#6E1F19;--rule:#191713;--hair:#C8BCA9;--dark:#211C19;--font-display:"Newsreader",Georgia,serif;--font-body:"Newsreader",Georgia,serif;--font-ui:"Inter",Arial,sans-serif;--bottom-padding:0px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.6;overflow-anchor:none;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+::selection{background:var(--red);color:var(--paper-hi)}a{color:inherit}img{display:block;max-width:100%}
+.sheet{max-width:1180px;margin:0 auto;padding:0 18px 64px}
+.view{display:none}.view.active{display:block}
+.dateline-bar{display:flex;flex-wrap:wrap;gap:4px 18px;justify-content:space-between;align-items:center;padding:10px 2px 8px;font-family:var(--font-ui);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.dateline-bar .pilot-mark{color:var(--red);font-weight:800}
+.masthead{text-align:center;border-top:4px solid var(--rule);border-bottom:1px solid var(--rule);padding:18px 0 14px}
+.masthead::after{content:"";display:block;border-bottom:3px solid var(--rule);margin-top:12px}
+.masthead h1{font-family:var(--font-display);font-weight:900;font-size:clamp(44px,11.5vw,104px);line-height:.98;margin:2px 0 8px}
+.tagline{font-style:italic;font-size:clamp(16px,2.6vw,21px);color:var(--ink-soft);margin:0}
+.edition-line{font-family:var(--font-ui);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin:10px 0 2px}
+.edition-line .dot{color:var(--red);padding:0 6px}
+.review-note{font-style:italic;font-size:14.5px;color:var(--ink-mute);margin:4px 0 0}
+.status-note{font-size:14.5px;color:var(--ink-soft);margin:8px auto 0;max-width:760px;line-height:1.6}
+.status-note strong{color:var(--red-deep)}
+.section-nav{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:2px solid var(--rule)}
+.section-nav .row{display:flex;flex-wrap:wrap;gap:2px}
+.section-nav a,.section-nav button{flex:0 0 auto;display:flex;align-items:center;min-height:44px;padding:0 14px;font-family:var(--font-ui);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink-soft);background:none;border:none;cursor:pointer}
+.section-nav a:first-child,.section-nav button:first-child{padding-left:2px;color:var(--red)}
+.kicker{font-family:var(--font-ui);font-size:11.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin:0 0 8px}
+.kicker.center{text-align:center}
+h2.headline{font-family:var(--font-display);font-weight:800;line-height:1.08;margin:0 0 12px;text-wrap:balance}
+.deck{font-size:19px;font-style:italic;color:var(--ink-soft);line-height:1.45;margin:0 0 14px}
+.article-body p{margin:0 0 1.05em;font-size:17.5px;line-height:1.75;text-align:left}
+.article-body p:last-child{margin-bottom:0}
+.dateline{font-family:var(--font-ui);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.source-line{font-size:13.5px;font-style:italic;color:var(--ink-mute);line-height:1.55;border-top:1px solid var(--hair);padding-top:10px;margin-top:18px;text-align:left;hyphens:none}
+.article-body hr.story-break{border:none;border-top:1px solid var(--hair);width:38%;margin:26px auto}
+figure{margin:0}figcaption{font-size:13px;font-style:italic;color:var(--ink-mute);line-height:1.5;padding-top:7px;border-bottom:1px solid var(--hair);padding-bottom:9px}
+.art-frame{border:1px solid var(--rule);padding:5px;background:var(--paper-hi)}.art-frame img{width:100%;height:auto}
+.section-head{border-top:4px solid var(--rule);border-bottom:1px solid var(--rule);padding:9px 0 8px;margin:44px 0 18px;display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.section-head h2{font-family:var(--font-display);font-weight:900;font-size:clamp(22px,4.6vw,30px);margin:0;text-transform:uppercase}
+.section-head .folio{font-family:var(--font-ui);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-mute)}
+/* Cards */
+.card{box-sizing:border-box;min-width:0;display:block;text-decoration:none;border:1px solid var(--rule);background:var(--paper-hi);padding:18px 18px 14px;margin:0 0 16px;cursor:pointer;width:100%;text-align:left;font:inherit;color:inherit}
+.card:hover,.card:focus-visible{outline:2px solid var(--red);outline-offset:1px}
+.card .sec{font-family:var(--font-ui);font-size:10.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:6px}
+.card .hed{font-family:var(--font-display);font-weight:800;font-size:clamp(21px,4.4vw,28px);line-height:1.2;display:block}
+.card .sum{font-size:15.5px;color:var(--ink-soft);line-height:1.6;display:block;margin-top:8px}
+.card .read{display:inline-flex;align-items:center;min-height:44px;font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red-deep);margin-top:6px}
+.card.lead-card{border:2px solid var(--rule);padding:22px 20px 16px;text-align:center}
+.card.lead-card .hed{font-size:clamp(30px,6vw,50px);line-height:1.08}
+.card.lead-card .sum{max-width:760px;margin-left:auto;margin-right:auto;font-size:17px}
+.card-grid{display:grid;gap:0}
+.teaser{border:2px solid var(--rule);background:var(--paper-dim);padding:20px 18px;margin-top:28px;display:block;text-decoration:none;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.teaser:hover,.teaser:focus-visible{outline:2px solid var(--red)}
+.teaser .hed{font-family:var(--font-display);font-weight:800;font-size:clamp(21px,4.4vw,28px);line-height:1.2;display:block}
+.teaser .sum{font-size:15px;color:var(--ink-soft);line-height:1.6;display:block;margin-top:6px}
+.teaser .read{display:inline-flex;align-items:center;min-height:44px;font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red-deep)}
+/* --- Magazine download offer --- */
+.mag-block{cursor:default}
+.mag-block:hover{outline:none}
+a.top-btn{text-decoration:none}
+.mag-block .top-btn{margin-top:14px}
+/* Article view */
+.back-btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 18px;border:2px solid var(--rule);background:var(--ink);color:var(--paper-hi);font-family:var(--font-ui);font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;text-decoration:none;margin:18px 0}
+.back-btn:hover,.back-btn:focus-visible{background:var(--red-deep);border-color:var(--red-deep)}
+.article-wrap{max-width:820px;margin:0 auto;padding-bottom:8px}
+.article-wrap h2.headline{font-size:clamp(30px,6vw,46px)}
+.article-wrap .deck{text-align:left}
+.article-wrap.lead-article h2.headline{text-align:center}
+.article-wrap.lead-article .deck{text-align:center}
+.article-wrap.lead-article .article-body>p:first-of-type::first-letter{font-family:var(--font-display);font-weight:900;font-size:58px;line-height:.82;float:left;padding:5px 10px 0 0;color:var(--red)}
+.corner-box{border:3px double var(--rule);background:var(--paper-hi);padding:22px 20px 18px}
+.corner-box .formula{font-family:var(--font-display);font-style:italic;font-weight:700;font-size:19px;text-align:center;margin:16px 0;color:var(--red-deep);line-height:1.4}
+.figures-panel{border:2px solid var(--rule);background:var(--paper-hi);padding:16px 18px 10px;margin:22px 0}
+.figures-panel h3{font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;margin:0 0 4px;color:var(--red);border-bottom:1px solid var(--rule);padding-bottom:8px}
+.figures-panel .sub{font-style:italic;font-size:13.5px;color:var(--ink-mute);margin:6px 0 10px}
+.figures-panel .how-counted{border-top:1px solid var(--rule);margin-top:10px;padding-top:10px}
+.figures-panel .how-label{display:block;font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:3px}
+.figures-panel .how-counted p{margin:0;font-size:14.5px;line-height:1.55;color:var(--ink-soft);text-align:left}
+.fig-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:7px 0;border-bottom:1px dotted var(--hair)}
+.fig-row:last-child{border-bottom:none}.fig-row .what{font-size:14.5px;color:var(--ink-soft)}
+.fig-row .num{font-family:var(--font-display);font-weight:800;font-size:21px;white-space:nowrap}
+.fig-row .num.neg{color:var(--red)}
+@media (max-width:560px){.figures-panel .fig-row .num{white-space:normal;text-align:right}}
+.watch-box{border:1px solid var(--rule);border-left:6px solid var(--red);background:var(--paper-dim);padding:13px 16px;margin:20px 0}
+.watch-box p{margin:0;font-size:15.5px;line-height:1.55;text-align:left}
+.watch-ed{font-family:var(--font-display);font-weight:900;font-size:clamp(22px,4.6vw,30px);line-height:1.15;margin:26px 0 4px;border-bottom:2px solid var(--rule);padding-bottom:10px}
+.watch-story{margin:22px 0 0}
+.watch-hed{display:flex;align-items:center;min-height:44px;padding:6px 0;background:none;border:none;font-family:var(--font-display);font-weight:800;font-size:19.5px;line-height:1.25;color:inherit;cursor:pointer;text-align:left}
+.watch-hed:hover,.watch-hed:focus-visible{color:var(--red-deep)}
+.watch-entry{border-bottom:1px solid var(--hair);padding:2px 0 14px}
+.watch-line{font-size:15.5px;line-height:1.6;margin:9px 0 0;max-width:820px}
+.watch-label{display:block;font-family:var(--font-ui);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:2px}
+.sig{font-family:var(--font-ui);font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;text-align:center;color:var(--ink-mute);margin-top:16px}
+.sources-list{list-style:none;margin:0;padding:0}
+.sources-list li{padding:10px 0 10px 20px;border-bottom:1px solid var(--hair);position:relative;font-size:15.5px;line-height:1.55}
+.sources-list li:last-child{border-bottom:none}
+.sources-list li::before{content:"";position:absolute;left:2px;top:19px;width:7px;height:7px;background:var(--red)}
+.sections-note{margin-top:22px;border:1px solid var(--rule);padding:15px 17px;background:var(--paper-dim);font-size:15px;line-height:1.6}
+.sections-note p{margin:0}
+/* Research desk */
+.desk{border-top:6px solid var(--red);background:var(--paper-hi);padding:26px 20px 8px;box-shadow:0 0 0 1px var(--rule)}
+.desk h2{font-family:var(--font-display);font-weight:900;font-size:clamp(28px,5.6vw,40px);margin:0 0 8px;line-height:1.05}
+.desk .intro{font-size:16.5px;line-height:1.65;max-width:820px;margin:0 0 6px}
+.desk h3.sub{font-family:var(--font-ui);font-size:12.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin:30px 0 12px;border-bottom:2px solid var(--rule);padding-bottom:7px}
+.stat-strip{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:18px}
+.stat-cell{background:var(--paper-hi);padding:14px}
+.stat-cell .big{font-family:var(--font-display);font-weight:900;font-size:30px;line-height:1;display:block}
+.stat-cell .lbl{font-family:var(--font-ui);font-size:10.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-mute);display:block;margin-top:6px;line-height:1.45}
+.track{border:1px solid var(--rule);padding:15px 17px;background:var(--paper);margin-top:4px}
+.track .t-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.track .t-title{font-family:var(--font-display);font-weight:800;font-size:20px}
+.track .t-status{font-family:var(--font-ui);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.track p{font-size:15px;line-height:1.6;margin:8px 0 0}
+.bar{height:12px;border:1px solid var(--rule);background:var(--paper-hi);margin-top:12px;position:relative}
+.bar i{position:absolute;inset:0;right:auto;background:var(--red);display:block}
+.bar-lbl{font-size:13px;font-style:italic;color:var(--ink-mute);margin-top:6px}
+.shelf{display:grid;gap:0}
+.shelf-row{display:grid;grid-template-columns:1fr;gap:2px;padding:11px 0;border-bottom:1px solid var(--hair)}
+.shelf-row:last-child{border-bottom:none}
+.shelf-row .work{font-weight:600;font-size:16px;line-height:1.4}
+.shelf-row .work .author{font-style:italic;font-weight:400;color:var(--ink-soft)}
+.shelf-row .meta{font-size:13.5px;color:var(--ink-mute);line-height:1.5}
+.chip{display:inline-block;font-family:var(--font-ui);font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;border:1.5px solid var(--ink);vertical-align:2px;margin-right:8px;white-space:nowrap}
+.chip.done{background:var(--ink);color:var(--paper-hi)}.chip.part{border-style:dashed;color:var(--ink-soft)}
+.score-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:9px 0;border-bottom:1px dotted var(--hair)}
+.score-row:last-child{border-bottom:none}.score-row .name{font-size:15.5px}
+.score-row .score{font-family:var(--font-display);font-weight:800;font-size:20px;white-space:nowrap}
+.score-row .score small{font-size:12px;font-family:var(--font-ui);font-weight:700;color:var(--red);letter-spacing:.1em;margin-left:5px}
+.open-list{list-style:none;margin:0;padding:0}
+.open-list li{padding:9px 0 9px 20px;border-bottom:1px solid var(--hair);position:relative;font-size:15px;line-height:1.55}
+.open-list li:last-child{border-bottom:none}
+.open-list li::before{content:"";position:absolute;left:2px;top:17px;width:7px;height:7px;border:1.5px solid var(--red)}
+.desk-cols{display:grid;gap:0 40px}
+.verify-note{font-size:14px;font-style:italic;color:var(--ink-mute);line-height:1.6;margin-top:18px;border-top:1px solid var(--hair);padding-top:12px}
+.colophon{margin-top:48px;border-top:4px solid var(--rule);padding-top:14px;text-align:center}
+.colophon .end-mark{font-family:var(--font-display);font-weight:900;font-size:20px}
+.colophon p{font-size:14px;font-style:italic;color:var(--ink-mute);max-width:640px;margin:8px auto 0;line-height:1.6}
+.rule-star{color:var(--red);font-size:15px;letter-spacing:.6em;text-align:center;margin:26px 0 0;padding-left:.6em}
+.howto{font-style:italic;font-size:14.5px;color:var(--ink-mute);text-align:center;margin:14px auto 0;max-width:640px}
+@media (min-width:760px){
+.sheet{padding:0 28px 72px}
+.card-grid{grid-template-columns:1fr 1fr;gap:0 28px}
+.stat-strip{grid-template-columns:repeat(4,1fr)}
+.shelf-row{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:baseline}
+.desk-cols{grid-template-columns:1fr 1fr}
+.desk{padding:32px 34px 14px}
+.corner-box{padding:28px 30px 22px}
+}
+
+/* --- Revision 2.0 --- */
+.tagline2{font-style:italic;font-size:14.5px;color:var(--ink-mute);margin:5px 0 0}
+.masthead .subtitle{font-family:var(--font-ui);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 4px}
+.nav-toggle{display:none;width:100%;align-items:center;gap:10px;min-height:48px;padding:0 14px;background:var(--dark);color:var(--paper-hi);border:none;font-family:var(--font-ui);font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;text-align:left}
+.nav-toggle .bars{display:inline-block;line-height:.8;font-size:18px}
+.section-nav a.active,.section-nav button.active{color:var(--red);box-shadow:inset 0 -3px 0 var(--red)}
+.dept-head-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.viewall{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border:1px solid var(--rule);background:var(--paper-hi);font-family:var(--font-ui);font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--red-deep);cursor:pointer}
+.viewall:hover,.viewall:focus-visible{background:var(--ink);color:var(--paper-hi)}
+.dept-toggle{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border:1px solid var(--hair);background:none;font-family:var(--font-ui);font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);cursor:pointer}
+.section-head{scroll-margin-top:96px}
+.dept.collapsed .dept-body{display:none}
+.latest-intro{font-size:16px;font-style:italic;color:var(--ink-soft);max-width:760px;margin:0 0 4px;line-height:1.6}
+.card{border:1px solid var(--hair);border-bottom:2px solid var(--rule)}
+.card .date{display:block;font-family:var(--font-ui);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin-top:8px}
+.mini-mast{text-align:center;border-top:4px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0 9px;margin-top:14px}
+.mini-mast::after{content:"";display:block;border-bottom:3px solid var(--rule);margin-top:8px}
+.mini-mast button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;background:none;border:none;cursor:pointer;font-family:var(--font-display);font-weight:900;font-size:clamp(26px,6vw,38px);line-height:1;color:var(--ink);padding:4px 8px}
+.mini-mast .sub{display:block;font-family:var(--font-ui);font-size:10.5px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--ink-soft);margin-top:5px}
+.mini-mast .ed{display:block;font-size:13px;font-style:italic;color:var(--ink-mute);margin-top:3px}
+.breadcrumb{font-family:var(--font-ui);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin:14px 0 10px;line-height:1.7}
+.breadcrumb button{background:none;border:none;padding:2px 0;font:inherit;color:var(--red-deep);cursor:pointer;text-transform:uppercase;letter-spacing:.1em}
+.breadcrumb .sep{color:var(--hair);padding:0 6px}
+.article-meta{font-family:var(--font-ui);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:9px 0;margin:0 0 20px;line-height:1.7}
+.article-meta strong{color:var(--ink-soft)}
+.related{border:1px solid var(--hair);border-top:3px solid var(--rule);background:var(--paper-hi);padding:16px 18px 8px;margin:26px 0 6px}
+.related h3{font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin:0 0 6px;color:var(--red)}
+.related button{display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid var(--hair);padding:11px 2px;cursor:pointer;font-family:var(--font-display);font-weight:700;font-size:18px;line-height:1.3;color:var(--ink)}
+.related button:last-of-type{border-bottom:none}
+.related button:hover,.related button:focus-visible{color:var(--red-deep)}
+.end-nav{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 4px}
+.end-nav .back-btn{margin:0}
+.view[id^="art-"] .end-nav .nav-link-btn{flex:1 1 100%}
+.view[id^="art-"] .end-nav .back-btn{flex:1 1 0;min-width:0;justify-content:center;text-align:center;font-size:12.5px;letter-spacing:.1em;padding:10px 8px}
+.sec-list-note{font-size:15.5px;font-style:italic;color:var(--ink-soft);line-height:1.6;max-width:760px;margin:0 0 18px}
+@media (max-width:759px){
+.nav-toggle{display:flex}
+.section-nav .row{display:none;flex-direction:column;gap:0;padding:6px 0}
+.section-nav.open .row{display:flex}
+.section-nav a,.section-nav button{width:100%;min-height:48px;border-bottom:1px solid var(--hair)}
+.section-nav a:first-child,.section-nav button:first-child{padding-left:14px}
+.dept-toggle{display:inline-flex}
+.masthead{padding:13px 0 11px}
+.masthead h1{font-size:clamp(38px,12.5vw,54px)}
+.article-body p{font-size:17px}
+.related button{font-size:17px;padding:13px 2px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* --- Story thumbnails --- */
+.card:not(.lead-card){display:flex;gap:14px;align-items:flex-start;text-align:left}
+.card .thumb{flex:0 0 120px;width:120px;aspect-ratio:5/4;border:1px solid var(--hair);border-radius:3px;overflow:hidden;background:var(--paper-dim)}
+.card .thumb img,.teaser .thumb img{width:100%;height:100%;object-fit:cover}
+.card .card-text,.teaser .card-text{flex:1 1 auto;min-width:0;display:block}
+.card.lead-card .lead-img{display:block;max-width:760px;margin:14px auto 2px;border:1px solid var(--hair);border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:var(--paper-dim)}
+.card.lead-card .lead-img img{width:100%;height:100%;object-fit:cover}
+.teaser.has-thumb{display:flex;gap:14px;align-items:flex-start;text-align:left}
+.teaser .thumb{flex:0 0 120px;width:120px;aspect-ratio:5/4;border:1px solid var(--hair);border-radius:12px;overflow:hidden;background:var(--paper-hi)}
+.related button{display:flex;align-items:center;gap:12px}
+.related .rthumb{flex:0 0 72px;width:72px;aspect-ratio:5/4;border:1px solid var(--hair);border-radius:8px;overflow:hidden;background:var(--paper-dim)}
+.related .rthumb img{width:100%;height:100%;object-fit:cover}
+.article-fig{margin:0 0 20px}
+.article-fig img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--hair);border-radius:12px}
+.desk-fig{margin:20px 0 4px;border:1px solid var(--hair);border-radius:12px;overflow:hidden}
+.desk-fig img{width:100%;aspect-ratio:21/9;object-fit:cover}
+@media (max-width:759px){
+.card:not(.lead-card){gap:11px;padding:14px 14px 10px}
+.card .thumb,.teaser .thumb{flex-basis:92px;width:92px}
+.related .rthumb{flex-basis:60px;width:60px}
+.desk-fig img{aspect-ratio:16/9}
+}
+
+.lang-bar{margin:0 0 18px}
+.lang-toggle{display:flex;border:2px solid var(--rule);background:var(--paper-hi);max-width:460px}
+.lang-opt{flex:1 1 0;min-width:0;min-height:44px;padding:10px 6px;background:none;border:none;cursor:pointer;font-family:var(--font-ui);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);text-align:center}
+.lang-opt+.lang-opt{border-left:2px solid var(--rule)}
+.lang-opt.is-active{background:var(--ink);color:var(--paper-hi)}
+.lang-opt:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
+.lang-note{font-family:var(--font-ui);font-size:11.5px;line-height:1.55;color:var(--ink-mute);margin:8px 0 0}
+[data-body-lang][hidden],[data-stand-lang][hidden]{display:none!important}
+/* --- Previous Editions archive --- */
+.edition-list{list-style:none;margin:0;padding:0}
+.edition-list li{border-bottom:1px solid var(--hair)}
+.edition-list li:last-child{border-bottom:none}
+.corrections-note{margin-top:28px;border-top:1px solid var(--hair);padding-top:16px;max-width:760px}
+.corrections-note h3{font-family:var(--font-display);font-weight:800;font-size:clamp(19px,4vw,23px);line-height:1.25;margin:0 0 10px}
+.corrections-note ul{margin:0;padding-left:20px}
+.corrections-note li{font-size:15.5px;line-height:1.6;color:var(--ink-soft);margin-bottom:10px}
+.corrections-note li:last-child{margin-bottom:0}
+.edition-entry{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:56px;padding:12px 4px;background:none;border:none;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.edition-entry .ed-name{font-family:var(--font-display);font-weight:800;font-size:clamp(19px,4vw,24px);line-height:1.25}
+.edition-entry .ed-meta{display:block;font-family:var(--font-ui);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin-top:4px}
+.edition-entry .ed-go{flex:0 0 auto;font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red-deep);white-space:nowrap}
+.edition-entry:hover .ed-name,.edition-entry:focus-visible .ed-name{color:var(--red-deep)}
+.edition-entry:focus-visible{outline:2px solid var(--red);outline-offset:1px}
+@media (max-width:360px){.lang-toggle{flex-direction:column}.lang-opt+.lang-opt{border-left:none;border-top:2px solid var(--rule)}}
+
+/* --- Permanent top buttons: Sources and Research Desk --- */
+.dateline-actions{display:inline-flex;gap:8px;flex-wrap:wrap}
+.top-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:2px solid var(--red);background:var(--red);color:var(--paper-hi);font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.top-btn:hover,.top-btn:focus-visible{background:var(--red-deep);border-color:var(--red-deep)}
+.top-btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+
+
+/* --- Front page featured row and featured card variant --- */
+.featured-row{display:grid;grid-template-columns:1fr;gap:0;margin-top:24px}
+.card.featured-card .hed{font-size:clamp(24px,4.6vw,32px)}
+@media (min-width:760px){
+.featured-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.breadcrumb button{padding:13px 0}
+.featured-row .card{margin-bottom:0}
+.card.featured-card{flex-direction:column;min-width:0}
+.card.featured-card .card-text{min-width:0}
+.card.featured-card .thumb{flex:0 0 auto;width:100%;aspect-ratio:16/10}
+}
+@media (max-width:759px){
+.card.featured-card{flex-direction:column}
+.card.featured-card .thumb{flex:0 0 auto;width:100%;aspect-ratio:16/10}
+.card.featured-card .card-text{width:100%}
+.card.featured-card .hed{font-size:clamp(23px,6vw,30px)}
+}
+
+/* --- Stage 2: article headers, pull quotes, references, neighbour links --- */
+.bigcard{display:block;border:1px solid var(--rule);background:var(--paper-hi);padding:18px 18px 14px;margin:0 0 22px}
+.bigcard-media{display:block}
+.bigcard-img{display:block;border:1px solid var(--hair);border-radius:3px;overflow:hidden;background:var(--paper-dim);aspect-ratio:16/10}
+.bigcard-img img{width:100%;height:100%;object-fit:cover;display:block}
+.bigcard-cap{display:block;font-size:13px;font-style:italic;color:var(--ink-mute);line-height:1.5;padding-top:7px;border-bottom:1px solid var(--hair);padding-bottom:9px}
+.bigcard-text{display:block;margin-top:14px}
+.bigcard .sec{font-family:var(--font-ui);font-size:10.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:6px}
+.bigcard-hed{font-family:var(--font-display);font-weight:800;font-size:clamp(25px,5.2vw,38px);line-height:1.15;display:block}
+.bigcard .sum{font-size:15.5px;color:var(--ink-soft);line-height:1.6;display:block;margin-top:8px}
+.bigcard-meta{display:block;font-family:var(--font-ui);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin-top:10px}
+@media (min-width:760px){
+.bigcard{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:center;padding:22px}
+.bigcard-text{margin-top:0}
+.bigcard-img{aspect-ratio:16/11}
+}
+.brief-meta{font-family:var(--font-ui);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin:-8px 0 18px}
+.pullquote{font-family:var(--font-display);font-weight:700;font-size:clamp(20px,3.8vw,25px);line-height:1.35;color:var(--red);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:16px 4px;margin:26px 0}
+.references{border-top:1px solid var(--hair);margin:26px 0 6px;padding-top:12px}
+.references h3{font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:0 0 8px}
+.references p{font-size:13.5px;font-style:italic;color:var(--ink-mute);line-height:1.55;margin:0 0 8px;text-align:left}
+.references p:last-child{margin-bottom:0}
+.end-nav .nav-link-btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 16px;border:2px solid var(--rule);background:var(--paper-hi);color:var(--ink);font-family:var(--font-display);font-weight:700;font-size:15.5px;line-height:1.3;cursor:pointer;text-align:left}
+.end-nav .nav-link-btn:hover,.end-nav .nav-link-btn:focus-visible{color:var(--red-deep);border-color:var(--red-deep)}
+.end-nav .nav-link-btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+
+/* --- Stage 3: publication search --- */
+.search-form{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 20px}
+.search-form input{flex:1 1 200px;min-width:0;min-height:48px;padding:10px 12px;border:2px solid var(--rule);background:var(--paper-hi);color:var(--ink);font-family:var(--font-body);font-size:16.5px}
+.search-form input:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+.search-go{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:2px solid var(--red);background:var(--red);color:var(--paper-hi);font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.search-go:hover,.search-go:focus-visible{background:var(--red-deep);border-color:var(--red-deep)}
+.search-go:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.filter-group{margin:0 0 16px}
+.filter-label{display:block;font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:0 0 8px}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px}
+.filter-chip{min-height:44px;padding:10px 14px;border:2px solid var(--rule);background:var(--paper-hi);color:var(--ink-soft);font-family:var(--font-ui);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.filter-chip[aria-pressed="true"]{background:var(--ink);color:var(--paper-hi);border-color:var(--ink)}
+.filter-chip:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+.filter-select{display:block;width:100%;max-width:420px;box-sizing:border-box;min-height:48px;padding:10px 12px;border:2px solid var(--rule);background:var(--paper-hi);color:var(--ink);font-family:var(--font-ui);font-size:13px;font-weight:700;letter-spacing:.06em;cursor:pointer}
+.filter-select:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+.search-count{font-family:var(--font-ui);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:22px 0 0}
+.search-state{font-size:16px;font-style:italic;color:var(--ink-soft);line-height:1.6;max-width:760px;margin:18px 0 0}
+.search-subhead{font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:26px 0 0}
+.related.search-results{margin-top:14px}
+.sr-main{display:block;min-width:0}
+.sr-hed{display:block}
+.sr-meta{display:block;font-family:var(--font-ui);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin-top:5px}
+.sr-snip{display:block;font-family:var(--font-body);font-weight:400;font-size:14.5px;line-height:1.55;color:var(--ink-soft);margin-top:6px}
+.sr-snip mark{background:var(--paper-dim);color:var(--red-deep);font-weight:700;padding:0 1px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* --- Department opening blocks (Stage 4) --- */
+.dept-open{border-bottom:2px solid var(--rule);padding-bottom:16px;margin-bottom:20px}
+.dept-open-img{display:block;border:1px solid var(--hair);border-radius:3px;overflow:hidden;background:var(--paper-dim);aspect-ratio:21/9;max-height:300px;margin:2px 0 12px}
+.dept-open-img img{width:100%;height:100%;object-fit:cover}
+.dept-count{font-family:var(--font-ui);font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin:0}
+@media (max-width:759px){.dept-open-img{aspect-ratio:12/5;max-height:150px}}
+
+/* --- Sticky bar (Stage 4) --- */
+.sticky-bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:6px;background:var(--paper);border-bottom:1px solid var(--hair);margin:0 -18px;padding:4px 6px}
+.sticky-bar .bar-name{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;background:none;border:none;cursor:pointer;font-family:var(--font-display);font-weight:900;font-size:clamp(9.5px,3vw,12.5px);letter-spacing:0;color:var(--ink);padding:0 2px;white-space:nowrap}
+.sticky-bar .bar-name:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.sticky-bar .bar-dept{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:var(--font-ui);font-size:clamp(8.5px,2.6vw,10.5px);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.sticky-bar .bar-links{flex:0 0 auto;display:inline-flex;align-items:center;gap:3px}
+.sticky-bar .top-btn{min-height:44px;padding:3px 5px;font-size:clamp(7.5px,2.3vw,9.5px);letter-spacing:.03em;border-width:1px;white-space:nowrap;line-height:1.15;text-align:center}
+@media (min-width:760px){.sticky-bar{margin:0 -28px;padding:5px 14px;gap:8px}.sticky-bar .bar-name{font-size:14px}.sticky-bar .bar-dept{font-size:11.5px}.sticky-bar .top-btn{font-size:10.5px;padding:4px 10px}.sticky-bar .top-btn br{display:none}}
+@media (max-width:360px){.sticky-bar{gap:4px;padding:4px 4px}.sticky-bar .bar-dept{letter-spacing:.04em}.sticky-bar .bar-links{gap:2px}.sticky-bar .top-btn{padding:3px 4px;letter-spacing:.02em}}
+@media (max-width:559px){.sticky-bar .bar-dept{display:none}}
+/* --- Header link row (views without a sticky bar) --- */
+.head-links{display:flex;justify-content:center;align-items:center;gap:3px;flex-wrap:wrap;margin:10px 0 4px}
+.head-links .top-btn{min-height:44px;padding:3px 5px;font-size:clamp(7.5px,2.3vw,9.5px);letter-spacing:.03em;border-width:1px;white-space:nowrap;line-height:1.15;text-align:center}
+@media (min-width:760px){.head-links .top-btn{font-size:10.5px;padding:4px 10px}.head-links .top-btn br{display:none}}
+@media (max-width:360px){.head-links .top-btn{padding:3px 4px;letter-spacing:.02em}}
+
+/* --- Brand package trial: wordmark, monograms, seal --- */
+.masthead picture{display:block}
+.masthead .wordmark{width:min(760px,100%);height:auto;aspect-ratio:1200/360;margin:2px auto 8px}
+.mini-mast .mini-mono{width:32px;height:32px;margin:0 auto 6px}
+.brand-seal{width:120px;height:auto;margin:0 auto 14px}
+@media (min-width:600px){.masthead .subtitle{display:none}}
+@media (max-width:599px){.masthead .wordmark{width:min(430px,100%);min-width:180px;aspect-ratio:940/220}}
+
+/* Multipage supplement: parity for elements that are links here and
+   buttons in the single file build, plus underline removal on the
+   class styled link rows. Generated; see the restructure plan. */
+.mini-mast a{min-height:44px;display:inline-flex;align-items:center;justify-content:center;background:none;border:none;cursor:pointer;font-family:var(--font-display);font-weight:900;font-size:clamp(26px,6vw,38px);line-height:1;color:var(--ink);padding:4px 8px;text-decoration:none}
+.breadcrumb a{background:none;border:none;padding:2px 0;font:inherit;color:var(--red-deep);cursor:pointer;text-transform:uppercase;letter-spacing:.1em;text-decoration:none}
+.related a{display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid var(--hair);padding:11px 2px;cursor:pointer;font-family:var(--font-display);font-weight:700;font-size:18px;line-height:1.3;color:var(--ink);text-decoration:none}
+.related a:last-of-type{border-bottom:none;text-decoration:none}
+.related a:hover,.related a:focus-visible{color:var(--red-deep);text-decoration:none}
+@media (max-width:759px){.related a{font-size:17px;padding:13px 2px;text-decoration:none}}
+.related a{display:flex;align-items:center;gap:12px;text-decoration:none}
+@media (min-width:760px){.breadcrumb a{padding:13px 0;text-decoration:none}}
+a.edition-entry{text-decoration:none;color:inherit}
+a.viewall{text-decoration:none}
+a.nav-link-btn{text-decoration:none}
+.sticky-bar a.bar-name{text-decoration:none}
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="view active" id="art-t9"><div class="mini-mast"><img class="mini-mono" src="../../assets/branding/logos/monogram-square.svg" alt="" aria-hidden="true" /><a href="../../">THE MATERIALIST</a><span class="sub">A Materialist Analysis of Politics, Economics, and Society</span><span class="ed">Vol. I, No. 1 &middot; Tuesday, December 8, 2026</span></div><div class="sticky-bar"><a class="bar-name" href="../../">THE MATERIALIST</a><span class="bar-dept">Technology &amp; AI</span><span class="bar-links"><a class="top-btn" href="../../sources/">Sources</a><a class="top-btn" href="../../research-desk/">Research <br>Desk</a><a class="top-btn" href="../../edition-archive/">Edition <br>Archive</a><a class="top-btn" href="../../search/">Search</a></span></div><div class="end-nav top-nav"><a class="back-btn" href="../">&larr; Return to Technology &amp; AI</a><a class="back-btn" href="../../">Back to front page</a></div><div class="article-wrap"><nav class="breadcrumb"><a href="../../">Front Page</a><span class="sep">/</span><a href="../">Technology &amp; AI</a></nav><div class="bigcard"><span class="bigcard-media"><span class="bigcard-img"><img src="../../assets/thumb-t9.webp" alt="Editorial illustration of an auction gavel raised over electricity pylons and a data center" /></span></span><span class="bigcard-text"><span class="sec">Technology &amp; AI</span><span class="bigcard-hed">29.4 Billion Dollars: The Auction Ledger Behind the New Law on Data Center Power</span><span class="sum">A federal law signed December 3 says new data centers must pay their own power costs; the PJM market monitor's figures show what households have been paying until now.</span><span class="bigcard-meta">The Materialist &middot; Technology &amp; AI Desk &middot; Thursday, December 3, 2026 &middot; 8 min read</span></span></div><div class="lang-bar"><div class="lang-toggle" role="group" aria-label="Text version"><button type="button" class="lang-opt" data-lang="original" aria-pressed="false">Original</button><button type="button" class="lang-opt is-active" data-lang="plain" aria-pressed="true">Plain Language</button></div><p class="lang-note">Plain Language is a reading aid. The Original text is the canonical version.</p></div><p class="deck" data-stand-lang="plain">A federal law signed December 3 says new data centers must pay their own power costs; the PJM market monitor's figures show what households have been paying until now.</p><div class="figures-panel"><h3>The Figures at a Glance</h3><p class="sub">From the market monitor's comparison, as reported in this story: each auction's cost with data centers in the system, and the monitor's figure for the same auction without them.</p><div class="fig-row"><span class="what">2025/26 auction, with data centers</span><span class="num">$14.7 billion</span></div><div class="fig-row"><span class="what">2025/26 auction, without</span><span class="num">5.4 billion</span></div><div class="fig-row"><span class="what">2026/27 auction, with</span><span class="num">16.1 billion</span></div><div class="fig-row"><span class="what">2026/27 auction, without</span><span class="num">8.8 billion</span></div><div class="fig-row"><span class="what">2027/28 auction, with</span><span class="num">16.4 billion</span></div><div class="fig-row"><span class="what">2027/28 auction, without</span><span class="num">9.9 billion</span></div><div class="fig-row"><span class="what">2028/29 auction, with</span><span class="num">16.4 billion</span></div><div class="fig-row"><span class="what">2028/29 auction, without</span><span class="num">10.1 billion</span></div><div class="fig-row"><span class="what">The four gaps together</span><span class="num">$29.4 billion</span></div><div class="fig-row"><span class="what">Auction price, 2024/25</span><span class="num">$28.92 per megawatt-day</span></div><div class="fig-row"><span class="what">Auction price, 2028/29</span><span class="num">$325 per megawatt-day</span></div><div class="fig-row"><span class="what">Added to the average Maryland household bill, first auction (state estimate)</span><span class="num">4 to $18 a month</span></div><div class="how-counted"><span class="how-label">How we counted</span><p>The $29.4 billion total adds the data center related increases that Monitoring Analytics, the independent monitor for the PJM grid, calculated across four of PJM's capacity auctions, as the monitor reported them on October 30, 2026. It counts commitments priced in those auctions, not plants already built, and it rests on one chain of sourcing: the monitor is the only body that performs this count, so no second count exists to check it against. If a winning project is canceled or a later auction reprices the capacity, the total falls.</p></div></div><div class="article-body" data-body-lang="original" hidden>
+<p>The numbers came first, and the law came after them. On Thursday, December 3, 2026, the President signed the Bipartisan American Affordability and Jobs Act of 2026, a permitting and energy law of nearly 500 pages. Its Section 2107 adds a new Section 229 to the Federal Power Act under the heading of ratepayer protection, and its central rule can be stated in one sentence from the enrolled text's own logic: no part of the retail incremental cost of serving a covered data center may be recovered in the rates of any other customer. Incremental cost is defined as what the utility would have avoided had the site never been served: the generation, storage, transmission and distribution built for it. The House had approved the bill on December 1, 2026 by 249 votes to 176; the Senate passed it 62 to 33. This story is a data story because the reason the rule exists is a set of figures, published five weeks earlier, that measured for the first time what data center demand had already cost everyone else on the largest grid in the country.</p>
+<p>The dataset is the work of Monitoring Analytics, the independent market monitor for PJM, the grid operator covering part of the eastern and midwestern United States. PJM pays power stations to be available through capacity auctions, one for each delivery year. The monitor re-ran the last four auctions with data center demand removed, and published the comparison on October 30, 2026. For 2025/26, the auction cost $14.7 billion with data centers and would have cost 5.4 billion without them: a difference of 9.3 billion. For 2026/27: 16.1 billion against 8.8 billion, a difference of 7.3 billion. For 2027/28: 16.4 billion against 9.9 billion, a difference of 6.5 billion. For 2028/29: 16.4 billion against 10.1 billion, a difference of 6.3 billion. The four differences sum to $29.4 billion added to the cost of four auctions by one class of customer. The auction price itself rose from $28.92 per megawatt-day for 2024/25 to $325 per megawatt-day for 2028/29, though rule changes to the auction itself were part of the first jump, a caveat the monitor's reporting carries and this paper keeps. Maryland's consumer advocate estimated that the first of the four auctions alone would add 4 to $18 a month to the average home's bill in that state.</p>
+<p>The mechanism is built into how a capacity market works. Every buyer in the auction pays the same clearing price, set by the most expensive station needed to meet forecast demand. When a wave of very large new customers raises the forecast, the clearing price rises for every buyer, not only for the newcomers. The cost of capacity built, in effect, for data centers is therefore spread across households and small businesses in the same market. That is the cross-subsidy Section 2107 now forbids at the retail level for new connections. The enrolled text goes further in three directions the figures explain. Before anything is built, the utility must obtain financial assurances or contributions covering the expected cost. While the site runs, none of its incremental cost may enter another customer's rates. If the operator cancels its contract or stops buying power, recovery continues until the full cost is recovered, so a failed project cannot strand its power stations on the public's bill. States may charge above incremental cost and use the surplus to cut other customers' bills, and may treat computational loads as a separate class. The law binds sites that interconnect on or after December 3, 2026. Deals already approved stay in force. There is no minimum size: the definition turns on a site's primary purpose, computing, covering AI training and deployment, software services and cryptocurrency mining, and leaving out information technology that merely serves a factory.</p><blockquote class="pullquote">That is the cross-subsidy Section 2107 now forbids at the retail level for new connections.</blockquote>
+<p>THE LEDGER is the dataset itself, restated as gain and payment. Until now, on the monitor's figures, other customers in PJM paid $29.4 billion across four auction years for capacity priced up by data center demand, of which Maryland's estimate gives the household scale: 4 to $18 a month from the first auction alone. Data center operators gained capacity at a shared price far below the cost their arrival imposed on the market, and utilities gained a growing rate base, the asset pile on which their regulated profit is calculated, part of it underwritten by customers who never signed a data center contract. From December 3, for new sites, the flow reverses on paper: the operator pays before, during and after, including after it leaves. What the ledger cannot yet show is the wholesale side. Section 2107 governs retail cost allocation, and the capacity auction is a wholesale market; the law instead directs the Federal Energy Regulatory Commission to propose, within 90 days, a transmission pricing rule charging eligible computational load customers the embedded cost of the grid plus a reasonable assessment of incremental cost. Whether the 29.4 billion dollar pattern stops depends on rules not yet written. This paper also notes what it could not verify: no Nevada-specific rate case or data center tariff decision fell inside this story's window. No Nevada angle is claimed.</p>
+<p>The historical parallel concerns who pays for a scarce thing whose price is set by the hunger of the buyers. In Capital, Volume III, Part VI, on ground rent, Marx argues that rent can rest on a monopoly price, a price determined neither by the price of production nor by the value of the commodity, but by the buyers' needs and ability to pay. Grid capacity in a tight market has taken on that character. The megawatt a data center must have, at the hour it must have it, is not priced by what it cost to produce in the abstract; it is priced by the intensity of the demand bidding for a fixed and slowly expanding supply, and until December 3 the premium was billed to everyone connected to the same wires. Marx's category was land. The auction has built its equivalent for electricity: a scarcity rent, collected through the clearing price, and socialized across the captive customers of a monopoly network. The new law does not abolish the scarcity. It reassigns who collects, and who pays, the rent.</p>
+<p>The strongest counterargument is empirical, and it comes from Lawrence Berkeley National Laboratory and Brattle researchers: across the United States, the states with the fastest-growing electricity demand generally saw retail prices fall in real terms over five years, because a grid's fixed costs spread over more units sold can make each unit cheaper. On this evidence, large new loads are not inherently a burden; they are a burden where capacity is scarce, and a benefit where it is plentiful, and a national rule written for the scarce case may raise costs, slow construction, and push data centers to states or countries with weaker rules, taking their tax base and construction jobs with them. The researchers themselves called it unclear whether the benign pattern will last. The answer from the PJM figures is narrower and stronger than a general claim about data centers: in the largest American market, measured by its own monitor, the benign pattern did not hold. Prices rose elevenfold and $29.4 billion of cost landed on other customers. A rule that assigns incremental cost to the load that causes it does not forbid a data center from ever lowering bills where capacity is spare; it forbids the specific transfer the monitor measured. If the industry's case is that its growth usually pays for itself, it can prove that case project by project, with the financial assurances the law now requires, rather than by billing the proof to Maryland households in advance.</p>
+<p>The stakes are the household bill and the shape of the AI buildout. Data centers are the physical form of the AI boom: every training run lands on a meter somewhere. Who pays that meter decides whether the boom's profits are private and its infrastructure costs public, or whether the firms capturing the profit carry the cost of the power their product consumes. December 3 drew that line in federal law for new sites.</p>
+<p>Watch: the paper is watching the PJM capacity auction for the 2029/30 delivery year, running December 9 to 15, 2026, the first held under the new law's shadow, though the law does not itself govern the auction; the consumer advocate complaint seeking a delay to that auction, at FERC in docket EL27-21, with responses due December 17, 2026; and Wednesday, March 3, 2027, the deadline for FERC to propose its transmission pricing rule for computational loads. One line in advance: if the 2029/30 auction clears at a price near the 2024/25 level and the monitor's next re-run attributes little or no added cost to data center demand, the analysis above, that scarcity pricing transfers data center costs to other customers as a standing pattern, will have to be narrowed to the four auctions measured here.</p>
+
+</div><div class="article-body" data-body-lang="plain">
+<p>The numbers came first, and the law came after them. On Thursday, December 3, 2026, the President signed the Bipartisan American Affordability and Jobs Act of 2026, a law on building permits and energy of nearly 500 pages. Its Section 2107 adds a new Section 229 to the Federal Power Act under the heading of ratepayer protection, and its central rule can be stated in one sentence from the enrolled text's own logic: no part of the extra retail cost of serving a covered data center may be charged to any other customer. Extra cost means what the power company would have avoided had the site never been served: the power stations, storage, and lines built for it. The House had approved the bill on December 1, 2026 by 249 votes to 176; the Senate passed it 62 to 33. This story is a data story because the reason the rule exists is a set of figures, published five weeks earlier, that measured for the first time what data center demand had already cost everyone else on the largest grid in the country.</p>
+<p>The figures are the work of Monitoring Analytics, the independent market monitor for PJM, the grid operator covering part of the eastern and midwestern United States. PJM pays power stations to be on standby through auctions, one for each year. The monitor re-ran the last four auctions with data center demand removed, and published the comparison on October 30, 2026. For 2025/26, the auction cost $14.7 billion with data centers and would have cost 5.4 billion without them: a gap of 9.3 billion. For 2026/27: 16.1 billion against 8.8 billion, a gap of 7.3 billion. For 2027/28: 16.4 billion against 9.9 billion, a gap of 6.5 billion. For 2028/29: 16.4 billion against 10.1 billion, a gap of 6.3 billion. The four gaps add up to $29.4 billion added to the cost of four auctions by one class of customer. The auction price itself rose from $28.92 per megawatt-day for 2024/25 to $325 per megawatt-day for 2028/29, though changes to the auction's own rules were part of the first jump, a warning the monitor's reporting carries and this paper keeps. Maryland's consumer advocate estimated that the first of the four auctions alone would add 4 to $18 a month to the average home's bill in that state.</p>
+<p>How the system works is built into how such an auction works. Every buyer in the auction pays the same final price, set by the most costly station needed to meet expected demand. When a wave of very large new customers raises the expected demand, the final price rises for every buyer, not only for the newcomers. The cost of standby power built, in effect, for data centers is therefore spread across homes and small firms in the same market. That is the cross-subsidy [one group of customers paying part of another group's costs] that Section 2107 now bans at the retail level for new connections. The enrolled text goes further in three ways the figures explain. Before anything is built, the power company must get financial guarantees or payments covering the expected cost. While the site runs, none of its extra cost may enter another customer's rates. If the operator cancels its contract or stops buying power, payment continues until the full cost is recovered, so a failed project cannot leave its power stations on the public's bill. States may charge above extra cost and use the surplus to cut other customers' bills, and may treat computing loads as a class of their own. The law binds sites that connect on or after December 3, 2026. Deals already approved stay in force. There is no minimum size: the test is a site's main purpose, computing, covering AI training and use, software services and cryptocurrency mining, and leaving out computer gear that merely serves a factory.</p><blockquote class="pullquote">That is the cross-subsidy [one group of customers paying part of another group's costs] that Section 2107 now bans at the retail level for new connections.</blockquote>
+<p>THE LEDGER is the dataset itself, restated as gain and payment. Until now, on the monitor's figures, other customers in PJM paid $29.4 billion across four auction years for standby power priced up by data center demand, of which Maryland's estimate gives the household scale: 4 to $18 a month from the first auction alone. Data center operators gained standby power at a shared price far below the cost their arrival placed on the market, and power companies gained a growing base of assets, the pile on which their regulated profit is worked out, part of it backed by customers who never signed a data center contract. From December 3, for new sites, the flow reverses on paper: the operator pays before, during and after, including after it leaves. What the ledger cannot yet show is the wholesale side. Section 2107 governs how retail costs are shared out, and the auction is a wholesale market; the law instead tells the Federal Energy Regulatory Commission to propose, within 90 days, a rule on transmission pricing charging eligible computing customers the built-in cost of the grid plus a fair share of what their arrival adds. Whether the 29.4 billion dollar pattern stops depends on rules not yet written. This paper also notes what it could not check: no Nevada rate case or data center tariff decision fell inside this story's window. No Nevada angle is claimed.</p>
+<p>The older parallel concerns who pays for a scarce thing whose price is set by how badly the buyers need it. In Capital, Volume III, Part VI, on ground rent [payment to a landowner for the use of land], Marx argues that rent can rest on a monopoly price [a price set by one seller's control, not by cost], a price set neither by the price of production nor by the value of the goods, but by the buyers' needs and ability to pay. Grid capacity in a tight market has taken on that character. The megawatt a data center must have, at the hour it must have it, is not priced by what it cost to produce in the abstract; it is priced by the strength of the demand bidding for a fixed and slowly growing supply, and until December 3 the premium was billed to everyone connected to the same wires. Marx's case was land. The auction has built its match for electricity: a scarcity rent, collected through the final price, and spread across the captive customers of a monopoly network. The new law does not end the scarcity. It reassigns who collects, and who pays, the rent.</p>
+<p>The strongest case against this reading is based on facts, and it comes from Lawrence Berkeley National Laboratory and Brattle researchers: across the United States, the states with the fastest-growing power demand mostly saw retail prices fall, after inflation, over five years, because a grid's fixed costs spread over more units sold can make each unit cheaper. On this evidence, large new loads are not by nature a burden; they are a burden where capacity is scarce, and a benefit where it is plentiful, and a national rule written for the scarce case may raise costs, slow building, and push data centers to states or countries with weaker rules, taking their tax base and building jobs with them. The researchers themselves called it unclear whether the benign pattern will last. The answer from the PJM figures is narrower and stronger than a general claim about data centers: in the largest American market, measured by its own monitor, the benign pattern did not hold. Prices rose elevenfold and $29.4 billion of cost landed on other customers. A rule that assigns extra cost to the load that causes it does not bar a data center from ever lowering bills where capacity is spare; it bars the specific transfer the monitor measured. If the industry's case is that its growth usually pays for itself, it can prove that case project by project, with the financial guarantees the law now requires, rather than by billing the proof to Maryland households in advance.</p>
+<p>The stakes are the household bill and the shape of the AI buildout. Data centers are the physical form of the AI boom: every training run lands on a meter somewhere. Who pays that meter decides whether the boom's profits are private and its power costs public, or whether the firms taking the profit carry the cost of the power their product uses. December 3 drew that line in federal law for new sites.</p>
+<p>Watch: the paper is watching the PJM auction for the 2029/30 year, running December 9 to 15, 2026, the first held under the new law's shadow, though the law does not itself govern the auction; the consumer advocate complaint seeking a delay to that auction, at FERC in docket EL27-21, with responses due December 17, 2026; and Wednesday, March 3, 2027, the last day for FERC to propose its transmission pricing rule for computing loads. One line in advance: if the 2029/30 auction clears at a price near the 2024/25 level and the monitor's next re-run puts little or no added cost down to data center demand, the reading above, that scarcity pricing moves data center costs onto other customers as a standing pattern, will have to be narrowed to the four auctions measured here.</p>
+
+</div><div class="references"><h3>Sources</h3><p>Sources: H.R. 2347 as enrolled, Section 2107 (new Section 229 of the Federal Power Act); Monitoring Analytics, analysis of the 2028/29 PJM auction, October 30, 2026; BakerHostetler and Morgan Lewis law firm analyses, December 2026; TechTarget, December 7, 2026; USA Today, December 3, 2026. Primary document: the enrolled text of the Bipartisan American Affordability and Jobs Act of 2026, Section 2107.</p></div><div class="related"><h3>Related Coverage</h3><a href="../texas-stops-taxing-the-toll-platform-fees-leave-the-sales-tax-base/"><span class="rthumb"><img src="../../assets/thumb-t10-360.webp" alt="Editorial illustration of a Texas market stall with a payment terminal and an open tax ledger" loading="lazy" /></span><span>Texas Stops Taxing the Toll: Platform Fees Leave the Sales Tax Base</span></a><a href="../meta-pays-331-million-more-and-louisiana-households-still-pay/"><span class="rthumb"><img src="../../assets/thumb-t1.webp" alt="Editorial illustration of a data center on farmland with power lines running to farmhouses" loading="lazy" /></span><span>Meta Pays $331 Million More, and Louisiana Households Still Pay</span></a><a href="../congress-writes-the-chip-ban-into-the-defense-bill/"><span class="rthumb"><img src="../../assets/thumb-t2.webp" alt="Editorial illustration of a semiconductor chip held before the Capitol dome beside a law scroll" loading="lazy" /></span><span>Congress Writes the Chip Ban Into the Defense Bill</span></a></div><div class="end-nav"><a class="nav-link-btn" href="../six-extra-weeks-what-the-reuters-contract-says-about-ai-in-the-unions/">Previous: Six Extra Weeks: What the Reuters Contract Says About AI, in the Union's Own Summary</a><a class="back-btn" href="../">&larr; Return to Technology &amp; AI</a><a class="back-btn" href="../../">Back to front page</a><a class="nav-link-btn" href="../texas-stops-taxing-the-toll-platform-fees-leave-the-sales-tax-base/">Next: Texas Stops Taxing the Toll: Platform Fees Leave the Sales Tax Base</a></div></div></div>
+</div>
+<script>
+
+(function(){
+  var tmLang='plain';
+  try{var savedLang=window.localStorage.getItem('materialistLang');if(savedLang==='original'||savedLang==='plain'){tmLang=savedLang;}}catch(e){}
+  function apply(lang){
+    tmLang=(lang==='plain')?'plain':'original';
+    var opts=document.querySelectorAll('.lang-opt');
+    for(var i=0;i<opts.length;i++){
+      var on=opts[i].getAttribute('data-lang')===tmLang;
+      if(on){opts[i].classList.add('is-active');}else{opts[i].classList.remove('is-active');}
+      opts[i].setAttribute('aria-pressed',on?'true':'false');
+    }
+    var els=document.querySelectorAll('[data-body-lang],[data-stand-lang]');
+    for(var j=0;j<els.length;j++){
+      var v=els[j].getAttribute('data-body-lang')||els[j].getAttribute('data-stand-lang');
+      els[j].hidden=(v!==tmLang);
+    }
+  }
+  function save(){
+    try{window.localStorage.setItem('materialistLang',tmLang);}catch(e){}
+  }
+  document.addEventListener('click',function(e){
+    var b=null;
+    if(e.target&&e.target.closest){b=e.target.closest('.lang-opt');}
+    if(b){apply(b.getAttribute('data-lang'));save();}
+  });
+  apply(tmLang);
+})();
+
+</script>
+</body>
+</html>
