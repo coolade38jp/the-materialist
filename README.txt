@@ -56,3 +56,4 @@ same edition.
 
 Refresh, December 9, 2026: the edition is renamed throughout to Vol. I, No. 1, at the owner's direction. Index rebuilt from the current Space build; assets unchanged.
 Refresh, December 9, 2026: the design refinement is propagated throughout: a three level front page with the lead story at lead size exactly once (and as a standard card inside its department), featured stories, big card article headers with desk attributions, reading times, pull quotes, references blocks, previous and next article links, publication wide search, department opening blocks with category descriptions, and sticky bars. Index rebuilt from the current Space build; assets unchanged.
+Refresh, December 9, 2026: sticky bar phone fix: the sticky bar no longer shows the department name below 560px width, where it truncated to fragments on phones. Index rebuilt from the current Space build; assets unchanged.
