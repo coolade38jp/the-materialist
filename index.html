@@ -321,8 +321,6 @@ a.top-btn{text-decoration:none}
 .filter-chip{min-height:44px;padding:10px 14px;border:2px solid var(--rule);background:var(--paper-hi);color:var(--ink-soft);font-family:var(--font-ui);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
 .filter-chip[aria-pressed="true"]{background:var(--ink);color:var(--paper-hi);border-color:var(--ink)}
 .filter-chip:focus-visible{outline:3px solid var(--red);outline-offset:1px}
-.search-date{width:100%;max-width:460px;min-height:48px;padding:10px 12px;border:2px solid var(--rule);background:var(--paper-hi);color:var(--ink);font-family:var(--font-ui);font-size:13px;font-weight:600}
-.search-date:focus-visible{outline:3px solid var(--red);outline-offset:1px}
 .search-count{font-family:var(--font-ui);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:22px 0 0}
 .search-state{font-size:16px;font-style:italic;color:var(--ink-soft);line-height:1.6;max-width:760px;margin:18px 0 0}
 .search-subhead{font-family:var(--font-ui);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:26px 0 0}
@@ -1556,17 +1554,11 @@ a.top-btn{text-decoration:none}
 </div>
 </div>
 <div class="filter-group">
-<label class="filter-label" for="dateFilter">Date</label>
-<select class="search-date" id="dateFilter">
-<option value="">All Dates</option>
-<option value="Tuesday, December 1, 2026">Tuesday, December 1, 2026</option>
-<option value="Wednesday, December 2, 2026">Wednesday, December 2, 2026</option>
-<option value="Thursday, December 3, 2026">Thursday, December 3, 2026</option>
-<option value="Friday, December 4, 2026">Friday, December 4, 2026</option>
-<option value="Monday, December 7, 2026">Monday, December 7, 2026</option>
-<option value="Tuesday, December 8, 2026">Tuesday, December 8, 2026</option>
-<option value="Wednesday, December 9, 2026">Wednesday, December 9, 2026</option>
-</select>
+<p class="filter-label" id="editionFilterLabel">Edition</p>
+<div class="chip-row" role="group" aria-labelledby="editionFilterLabel">
+<button type="button" class="filter-chip" data-chip-group="edition" data-chip-value="" aria-pressed="true">All Editions</button>
+<button type="button" class="filter-chip" data-chip-group="edition" data-chip-value="Vol. I, No. 1" aria-pressed="false">Vol. I, No. 1</button>
+</div>
 </div>
 <p class="search-count" id="searchCount" aria-live="polite"></p>
 <div id="searchResults"></div>
@@ -1757,10 +1749,12 @@ document.addEventListener('click',function(e){
 <script>
 (function(){
   var DEPTS=['United States','International','Labor','Political Economy','Technology & AI','Nevada','Culture','Editorial & Theory'];
+  var EDITION='Vol. I, No. 1';
+  var EDITION_SEARCH=' vol. i, no. 1 volume i number 1 first edition first full edition founding edition';
   var built=false;
   var articles=[];
   var extras=[];
-  var state={dept:'',type:'',date:''};
+  var state={dept:'',type:'',edition:''};
   window.tmSearch={built:false};
   function clean(s){return (s||'').replace(/\s+/g,' ').trim();}
   function currentLang(){
@@ -1838,13 +1832,14 @@ document.addEventListener('click',function(e){
         dept:card.dept,
         summary:card.summary,
         date:card.date,
+        edition:EDITION,
         thumb:card.thumb,
         type:type,
         read:read,
         parasOriginal:bodyParas(v,'original'),
         parasPlain:bodyParas(v,'plain')
       };
-      rec.searchText=(rec.headline+' '+rec.summary+' '+rec.dept+' '+rec.parasOriginal.join(' ')+' '+rec.parasPlain.join(' ')).toLowerCase();
+      rec.searchText=(rec.headline+' '+rec.summary+' '+rec.dept+' '+rec.edition+EDITION_SEARCH+' '+rec.parasOriginal.join(' ')+' '+rec.parasPlain.join(' ')).toLowerCase();
       articles.push(rec);
     }
     var desk=document.getElementById('view-research');
@@ -1870,7 +1865,8 @@ document.addEventListener('click',function(e){
           target:'view-research',
           headline:hd,
           paras:paras,
-          searchText:(hd+' '+full.join(' ')).toLowerCase()
+          edition:EDITION,
+          searchText:(hd+' '+full.join(' ')+' '+EDITION+EDITION_SEARCH).toLowerCase()
         });
       }
     }
@@ -1888,7 +1884,8 @@ document.addEventListener('click',function(e){
           target:'view-sources',
           headline:head,
           paras:[txt],
-          searchText:txt.toLowerCase()
+          edition:EDITION,
+          searchText:(txt+' '+EDITION+EDITION_SEARCH).toLowerCase()
         });
       }
       var note=src.querySelector('.sections-note');
@@ -1905,7 +1902,8 @@ document.addEventListener('click',function(e){
             target:'view-sources',
             headline:'Sections Note',
             paras:nparas,
-            searchText:('Sections Note '+nparas.join(' ')).toLowerCase()
+            edition:EDITION,
+            searchText:('Sections Note '+nparas.join(' ')+' '+EDITION+EDITION_SEARCH).toLowerCase()
           });
         }
       }
@@ -2035,7 +2033,7 @@ document.addEventListener('click',function(e){
       var rec=articles[i];
       if(state.dept&&rec.dept!==state.dept){continue;}
       if(state.type&&rec.type!==state.type){continue;}
-      if(state.date&&rec.date!==state.date){continue;}
+      if(state.edition&&rec.edition!==state.edition){continue;}
       var ok=true;
       for(var w=0;w<words.length;w++){
         if(rec.searchText.indexOf(words[w])<0){ok=false;break;}
@@ -2120,13 +2118,10 @@ document.addEventListener('click',function(e){
         }
         if(group==='dept'){state.dept=val;}
         if(group==='type'){state.type=val;}
+        if(group==='edition'){state.edition=val;}
         buildIndex();
         runSearch();
       });
-    }
-    var sel=document.getElementById('dateFilter');
-    if(sel){
-      sel.addEventListener('change',function(){state.date=this.value;buildIndex();runSearch();});
     }
     document.addEventListener('click',function(e){
       if(e.target&&e.target.closest&&e.target.closest('.lang-opt')&&built){runSearch();}
