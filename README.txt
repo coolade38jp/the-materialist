@@ -45,3 +45,13 @@ buttons), same method.
 Refreshed again 2026-12-09 from the current Space build, same method.
 Refreshed again 2026-12-09 from the current Space build, same method.
 Refreshed again 2026-12-09 from the current Space build, same method.
+
+GITHUB PAGES
+This site is also published at https://coolade38jp.github.io/the-materialist/
+(repository coolade38jp/the-materialist, published from branch main, root
+folder, HTTPS enforced). Future builds propagate there the same way as the
+Drive copy: whenever this folder is refreshed to a new build, the GitHub
+repository is updated to the same build, so every public copy carries the
+same edition.
+
+Refresh, December 9, 2026: the edition is renamed throughout to Vol. I, No. 1, at the owner's direction. Index rebuilt from the current Space build; assets unchanged.
