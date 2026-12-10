@@ -1938,6 +1938,19 @@ document.addEventListener('click',function(e){
     sel.value=state.edition;
   }
   function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+  function wordHit(text,word){
+    if(text.indexOf(word)>=0){return true;}
+    if(word.length>=4&&word.charAt(word.length-1)==='s'){
+      if(text.indexOf(word.slice(0,-1))>=0){return true;}
+      if(word.length>=5&&word.slice(-2)==='es'&&text.indexOf(word.slice(0,-2))>=0){return true;}
+    }
+    return false;
+  }
+  function countHits(text,words){
+    var n=0;
+    for(var i=0;i<words.length;i++){if(wordHit(text,words[i])){n++;}}
+    return n;
+  }
   function markSnippet(container,snippetText,words){
     if(!words.length){container.textContent=snippetText;return;}
     var pattern=new RegExp('('+words.map(esc).join('|')+')','gi');
@@ -2054,17 +2067,16 @@ document.addEventListener('click',function(e){
     }
     var words=q.split(' ');
     var phrase=q;
+    var need=(words.length<=2)?words.length:Math.ceil(words.length/2);
+    var phraseHit=false;
     var matched=[];
     for(var i=0;i<articles.length;i++){
       var rec=articles[i];
       if(state.dept&&rec.dept!==state.dept){continue;}
       if(state.type&&rec.type!==state.type){continue;}
       if(state.edition&&rec.edition!==state.edition){continue;}
-      var ok=true;
-      for(var w=0;w<words.length;w++){
-        if(rec.searchText.indexOf(words[w])<0){ok=false;break;}
-      }
-      if(!ok){continue;}
+      var hits=countHits(rec.searchText,words);
+      if(hits<need){continue;}
       var headLow=rec.headline.toLowerCase();
       var sumLow=rec.summary.toLowerCase();
       var tier=2;
@@ -2079,17 +2091,26 @@ document.addEventListener('click',function(e){
       var boost=2;
       if(headLow.indexOf(phrase)>=0){boost=0;}
       else if(rec.searchText.indexOf(phrase)>=0){boost=1;}
-      matched.push({rec:rec,tier:tier,boost:boost});
+      if(hits>=words.length&&boost<2){phraseHit=true;}
+      matched.push({rec:rec,tier:tier,boost:boost,partial:(hits<words.length)?1:0,hits:hits});
     }
-    matched.sort(function(x,y){return (x.tier-y.tier)||(x.boost-y.boost);});
+    matched.sort(function(x,y){
+      if(x.partial!==y.partial){return x.partial-y.partial;}
+      if(x.partial&&x.hits!==y.hits){return y.hits-x.hits;}
+      return (x.tier-y.tier)||(x.boost-y.boost);
+    });
     var extraMatched=[];
+    var extraPartial=[];
     for(var e=0;e<extras.length;e++){
       var ex=extras[e];
-      var ok2=true;
-      for(var w2=0;w2<words.length;w2++){
-        if(ex.searchText.indexOf(words[w2])<0){ok2=false;break;}
-      }
-      if(ok2){extraMatched.push(ex);}
+      var ehits=countHits(ex.searchText,words);
+      if(ehits>=words.length){extraMatched.push(ex);if(ex.searchText.indexOf(phrase)>=0){phraseHit=true;}}
+      else if(ehits>=need){extraPartial.push(ex);}
+    }
+    if(phraseHit){
+      matched=matched.filter(function(m){return !m.partial;});
+    }else{
+      extraMatched=extraMatched.concat(extraPartial);
     }
     var totalArts=matched.length;
     var shown=matched.slice(0,50);
