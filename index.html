@@ -285,6 +285,12 @@ a.top-btn{text-decoration:none}
 .top-btn:hover,.top-btn:focus-visible{background:var(--red-deep);border-color:var(--red-deep)}
 .top-btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 
+/* --- Proposal 1: compact front masthead (UI audit TM-02 and TM-12) --- */
+@media (max-width:759px){
+#view-front .dateline-actions{flex:1 1 100%;flex-wrap:nowrap;justify-content:space-between}
+#view-front .dateline-actions .top-btn{padding:10px 6px;font-size:clamp(9px,2.6vw,11px);letter-spacing:.05em;white-space:nowrap}
+}
+
 
 /* --- Front page featured row and featured card variant --- */
 .featured-row{display:grid;grid-template-columns:1fr;gap:0;margin-top:24px}
@@ -407,14 +413,10 @@ a.nav-link-btn{text-decoration:none}
 <body>
 <div class="sheet">
 <div class="view active" id="view-front">
-  <div class="dateline-bar"><span class="pilot-mark">Vol. I, No. 1: The First Full Edition</span><span>Covering December 1 to 9, 2026</span><span class="dateline-actions"><a class="top-btn" href="sources/">Sources</a><a class="top-btn" href="research-desk/">Research Desk</a><a class="top-btn" href="edition-archive/">Edition Archive</a><a class="top-btn" href="search/">Search</a></span></div>
+  <div class="dateline-bar"><span class="pilot-mark">Vol. I, No. 1</span><span>Tuesday, December 8, 2026</span><span>Covering December 1 to 9, 2026</span><span class="dateline-actions"><a class="top-btn" href="sources/">Sources</a><a class="top-btn" href="research-desk/">Research Desk</a><a class="top-btn" href="edition-archive/">Edition Archive</a><a class="top-btn" href="search/">Search</a></span></div>
   <header class="masthead">
-    <p class="edition-line">Vol. I, No. 1 <span class="dot">&bull;</span> Tuesday, December 8, 2026</p>
     <picture><source media="(max-width: 599px)" srcset="assets/branding/logos/wordmark-compact.svg" /><img class="wordmark" src="assets/branding/logos/wordmark-horizontal.svg" alt="THE MATERIALIST" /></picture>
-    <p class="subtitle">A Materialist Analysis of Politics, Economics, and Society</p>
     <p class="tagline2">Understanding the world through class, history, and political economy</p>
-    <p class="review-note">The first full edition of THE MATERIALIST. This edition covers December 1 to 9, 2026.</p>
-    <p class="howto">Tap any story to read the full story, with the paper&rsquo;s full analysis. Use &ldquo;Back to front page&rdquo; to return.</p>
   </header>
   <nav class="section-nav" id="mainNav" aria-label="Sections of this edition"><button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu"><span class="bars" aria-hidden="true">&#9776;</span> Sections &amp; Departments</button><div class="row" id="mainMenu">
     <a href="united-states/">United States</a><a href="international/">International</a><a href="labor/">Labor</a><a href="political-economy/">Political Economy</a><a href="technology-ai/">Technology &amp; AI</a><a href="nevada/">Nevada</a><a href="culture/">Culture</a><a href="editorial-theory/">Editorial &amp; Theory</a>
