@@ -24,7 +24,7 @@ An independent editorial identity for a serious newspaper and political-economic
 - Display/headlines: Newsreader (preferred); Georgia/Times New Roman fallback.
 - Body/editorial text: Newsreader.
 - Interface/navigation/metadata: Inter.
-- Do not use the logo SVG's fallback type as a substitute for final custom lettering. For a locked production mark, convert chosen lettering to vector outlines in a design editor after confirming the licensed font files and exact rendering.
+- The logo SVGs are locked production marks: their lettering is Newsreader converted to vector outlines (owner decision, December 10, 2026), so the marks render identically everywhere with no font dependency. Do not re-set the lettering as live text.
 
 ## Usage
 - Use the horizontal wordmark on desktop mastheads and edition title pages.
@@ -39,7 +39,7 @@ An independent editorial identity for a serious newspaper and political-economic
 - Recommended minimum widths: horizontal wordmark 280 px; compact wordmark 180 px; monogram 24 px (32 px preferred); seal 96 px.
 
 ## Production notes
-These files are editable SVG vector artwork. The wordmark uses system serif font fallbacks and is not yet converted to outlined glyph paths. For final commercial deployment, confirm the selected Newsreader/Inter font files and licensing, then convert the approved custom wordmark lettering to outlines in a vector editor. The SVG marks are scalable and suitable as a production-ready first implementation, with final font outlining recommended before print vendor handoff.
+These files are SVG vector artwork with the lettering converted to outlined glyph paths in Newsreader, the paper's own typeface (owner decision, December 10, 2026; UI audit item TM-15). No installed font is needed to render them correctly at any size, and the PNG exports in the brand package are rendered from these outlined files. The earlier Georgia live text versions are retired; they survive only in the project's file versions archive.
 
 
 ## Updated publication seal direction

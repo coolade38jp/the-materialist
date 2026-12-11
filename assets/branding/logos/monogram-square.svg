@@ -1,9 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img">
 <title>THE MATERIALIST</title>
-<desc>Editorial identity for THE MATERIALIST newspaper and political-economic journal.</desc>
-
-
+<desc>Outlined candidate: THE MATERIALIST wordmark set in Newsreader, letterforms converted to vector paths. Geometry, colors, and layout identical to the approved original; only the typeface changed from Georgia to Newsreader and the lettering locked as paths.</desc>
 <rect x="24" y="24" width="464" height="464" rx="54" fill="#772B27"/>
-<text x="256" y="365" text-anchor="middle" fill="#F2EBDD" font-family="Georgia, 'Times New Roman', serif" font-size="350" font-weight="700">M</text>
-
+<path fill="#F2EBDD" d="M415.0 349.3 445.1 358.9V365.0H311.3V358.9L342.6 351.4L326.4 138.6L329.5 139.0L243.9 366.2H205.7L120.0 140.5L123.2 140.1L110.3 352.2L140.5 358.9V365.0H68.1V358.9L96.3 352.2L109.5 134.8L77.8 121.0V114.8H186.5L257.1 305.8L252.1 305.7L323.5 114.8H429.7V121.0L397.3 129.6Z"/>
 </svg>
